@@ -1,0 +1,130 @@
+{
+  "ros1": {
+    "rodada_1": {
+      "pacotes": {
+        "PASS": 196,
+        "total": 196
+      },
+      "bdd": {
+        "PASS": 50,
+        "XFAIL": 1,
+        "total": 51
+      },
+      "internos": {
+        "PASS": 246,
+        "XFAIL": 1,
+        "total": 247
+      },
+      "executores": {
+        "PASS": 29,
+        "total": 29
+      },
+      "soma_atributos_tests": 367
+    },
+    "rodada_2": {
+      "pacotes": {
+        "PASS": 196,
+        "total": 196
+      },
+      "bdd": {
+        "PASS": 50,
+        "XFAIL": 1,
+        "total": 51
+      },
+      "internos": {
+        "PASS": 246,
+        "XFAIL": 1,
+        "total": 247
+      },
+      "executores": {
+        "PASS": 29,
+        "total": 29
+      },
+      "soma_atributos_tests": 367
+    },
+    "rodada_3": {
+      "pacotes": {
+        "PASS": 196,
+        "total": 196
+      },
+      "bdd": {
+        "PASS": 50,
+        "XFAIL": 1,
+        "total": 51
+      },
+      "internos": {
+        "PASS": 246,
+        "XFAIL": 1,
+        "total": 247
+      },
+      "executores": {
+        "PASS": 29,
+        "total": 29
+      },
+      "soma_atributos_tests": 367
+    }
+  },
+  "ros2": {
+    "pacotes": {
+      "PASS": 412,
+      "SKIP": 7,
+      "XFAIL": 2,
+      "total": 421
+    },
+    "bdd": {
+      "PASS": 40,
+      "XFAIL": 8,
+      "FAIL": 3,
+      "total": 51
+    },
+    "internos": {
+      "PASS": 452,
+      "SKIP": 7,
+      "XFAIL": 10,
+      "FAIL": 3,
+      "total": 472
+    }
+  },
+  "ros1_paciente_complementar": {
+    "PASS": 5,
+    "total": 5
+  },
+  "cobertura_ros2": {
+    "packages": {
+      "covered_lines": 2549,
+      "num_statements": 3147,
+      "percent_covered": 77.94299876084263,
+      "percent_covered_display": "78",
+      "missing_lines": 598,
+      "excluded_lines": 0,
+      "num_branches": 888,
+      "num_partial_branches": 154,
+      "covered_branches": 596,
+      "missing_branches": 292
+    },
+    "bdd": {
+      "covered_lines": 2370,
+      "num_statements": 3147,
+      "percent_covered": 71.92069392812887,
+      "percent_covered_display": "72",
+      "missing_lines": 777,
+      "excluded_lines": 0,
+      "num_branches": 888,
+      "num_partial_branches": 186,
+      "covered_branches": 532,
+      "missing_branches": 356
+    },
+    "combined": {
+      "covered_lines": 2724,
+      "num_statements": 3147,
+      "percent_covered": 84.18835192069393,
+      "percent_covered_display": "84",
+      "missing_lines": 423,
+      "excluded_lines": 0,
+      "num_branches": 888,
+      "num_partial_branches": 143,
+      "covered_branches": 673,
+      "missing_branches": 215
+    }
+  }
+}

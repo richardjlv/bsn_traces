@@ -1,5 +1,7 @@
 # Campanhas de trace e cobertura do SA-BSN
 
+Atualização de 29/11: [campanhas de 28/11 e validação complementar do paciente](diagnosticos/validacao_2026-11-28/LEIA-ME.txt). ROS1: três rodadas com 246 PASS e 1 XFAIL em 247 casos internos cada. ROS2: 452 PASS, 3 FAIL, 7 SKIP e 10 XFAIL em 472 casos; cobertura de produção de 86,56% das linhas e 75,79% dos ramos. O PASS de BDD17 não demonstra aumento efetivo da taxa. As campanhas históricas abaixo permanecem preservadas.
+
 [Revisão temporal BSN-P03 em ROS 1 e ROS 2](diagnosticos/bsn_p03_2026-11-12/README.md): dois cenários aprovados por versão após correções exclusivas dos testes; tentativas anteriores preservadas e limites da medição explicitados.
 
 [Integração dos quatro casos B7 à suíte ROS 1](diagnosticos/b7_suite_ros1_2026-11-02/README.md): 15 testes de configuração aprovados e quatro reprovações na cópia com o defeito reintroduzido, em execução direta com gtest.

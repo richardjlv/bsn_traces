@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite errors="0" failures="0" hostname="bsn-virtualbox" name="pytest" skipped="0" tests="9" time="11.598" timestamp="2026-11-28T13:57:28.912803"><testcase classname="" file="../../../../../../../.local/lib/python2.7/site-packages/pytest_bdd/scenario.py" line="224" name="test_the_adaptation_enactor_exchanges_adaptation_strategies_with_the_reliability_engine" time="0.711"><system-out>node /enactor, inbound_connections [u&apos;/event&apos;, u&apos;/strategy&apos;] subscriptions: [u&apos;/event&apos;, u&apos;/strategy&apos;]
+missing_topics: []
+is_receiving: True, for topic /strategy and node /enactor
+missing_topics: []
+node /enactor, outbound_connections [u&apos;/log_adapt&apos;, u&apos;/exception&apos;] publications: [u&apos;/exception&apos;, u&apos;/log_adapt&apos;, u&apos;/rosout&apos;]
+missing_topics: []
+node /enactor is publishing to all expected topics.
+</system-out></testcase><testcase classname="" file="../../../../../../../.local/lib/python2.7/site-packages/pytest_bdd/scenario.py" line="224" name="test_the_adaptation_enactor_exchanges_adaptation_records_with_the_system_log" time="0.711"><system-out>node /enactor, inbound_connections [u&apos;/event&apos;, u&apos;/strategy&apos;] subscriptions: [u&apos;/event&apos;, u&apos;/strategy&apos;]
+missing_topics: []
+is_receiving: True, for topic /event and node /enactor
+missing_topics: []
+node /enactor, outbound_connections [u&apos;/log_adapt&apos;, u&apos;/exception&apos;] publications: [u&apos;/exception&apos;, u&apos;/log_adapt&apos;, u&apos;/rosout&apos;]
+missing_topics: []
+node /enactor is publishing to all expected topics.
+</system-out></testcase><testcase classname="" file="../../../../../../../.local/lib/python2.7/site-packages/pytest_bdd/scenario.py" line="224" name="test_the_system_log_receives_each_topic_collected_by_the_log_collector[sensor event]" time="0.375"><system-out>node /logger, inbound_connections [u&apos;/log_adapt&apos;, u&apos;/log_status&apos;, u&apos;/log_energy_status&apos;, u&apos;/log_event&apos;, u&apos;/log_uncertainty&apos;] subscriptions: [u&apos;/log_adapt&apos;, u&apos;/log_energy_status&apos;, u&apos;/log_event&apos;, u&apos;/log_status&apos;, u&apos;/log_uncertainty&apos;]
+missing_topics: []
+is_receiving: True, for topic /log_event and node /logger
+missing_topics: []
+</system-out></testcase><testcase classname="" file="../../../../../../../.local/lib/python2.7/site-packages/pytest_bdd/scenario.py" line="224" name="test_the_system_log_receives_each_topic_collected_by_the_log_collector[sensor status]" time="0.379"><system-out>node /logger, inbound_connections [u&apos;/log_adapt&apos;, u&apos;/log_status&apos;, u&apos;/log_energy_status&apos;, u&apos;/log_event&apos;, u&apos;/log_uncertainty&apos;] subscriptions: [u&apos;/log_adapt&apos;, u&apos;/log_energy_status&apos;, u&apos;/log_event&apos;, u&apos;/log_status&apos;, u&apos;/log_uncertainty&apos;]
+missing_topics: []
+is_receiving: True, for topic /log_status and node /logger
+missing_topics: []
+</system-out></testcase><testcase classname="" file="../../../../../../../.local/lib/python2.7/site-packages/pytest_bdd/scenario.py" line="224" name="test_the_system_log_receives_each_topic_collected_by_the_log_collector[sensor energy status]" time="0.374"><system-out>node /logger, inbound_connections [u&apos;/log_adapt&apos;, u&apos;/log_status&apos;, u&apos;/log_energy_status&apos;, u&apos;/log_event&apos;, u&apos;/log_uncertainty&apos;] subscriptions: [u&apos;/log_adapt&apos;, u&apos;/log_energy_status&apos;, u&apos;/log_event&apos;, u&apos;/log_status&apos;, u&apos;/log_uncertainty&apos;]
+missing_topics: []
+is_receiving: True, for topic /log_energy_status and node /logger
+missing_topics: []
+</system-out></testcase><testcase classname="" file="../../../../../../../.local/lib/python2.7/site-packages/pytest_bdd/scenario.py" line="224" name="test_the_system_log_sends_reconfiguration_requests_to_the_parameter_adapter" time="0.336"><system-out>node /logger, outbound_connections [u&apos;/reconfigure&apos;, u&apos;/persist&apos;, u&apos;/event&apos;] publications: [u&apos;/event&apos;, u&apos;/persist&apos;, u&apos;/reconfigure&apos;, u&apos;/rosout&apos;, u&apos;/status&apos;]
+missing_topics: []
+node /logger is publishing to all expected topics.
+</system-out></testcase><testcase classname="" file="../../../../../../../.local/lib/python2.7/site-packages/pytest_bdd/scenario.py" line="224" name="test_an_adaptation_command_is_issued_within_10_seconds_after_reliability_degradation_g4g5" time="4.761"></testcase><testcase classname="" file="../../../../../../../.local/lib/python2.7/site-packages/pytest_bdd/scenario.py" line="224" name="test_adaptation_continues_while_sensor_reliability_stays_above_the_threshold_g4g5" time="3.319"></testcase><testcase classname="" file="../../../../../../../.local/lib/python2.7/site-packages/pytest_bdd/scenario.py" line="224" name="test_a_failed_adaptation_attempt_is_recorded_in_the_system_log_g4g5" time="0.579"><system-out>Persist confirmado mesmo com o sensor desconectado: type=AdaptationCommand source=/enactor content=freq=4.094119
+</system-out></testcase></testsuite></testsuites>

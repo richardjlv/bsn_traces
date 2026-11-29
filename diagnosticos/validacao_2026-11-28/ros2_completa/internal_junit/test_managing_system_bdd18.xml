@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="43.524" timestamp="2026-11-28T22:24:47.499259" hostname="bsn-virtualbox"><testcase classname="steps.test_managing_system" name="test_sampling_rate_decreases_after_sensor_reliability_recovers_g4g5" time="43.077"><failure message="AssertionError: BDD18: no frequency command during degradation&#10;assert None is not None">request = &lt;FixtureRequest for &lt;Function test_sampling_rate_decreases_after_sensor_reliability_recovers_g4g5&gt;&gt;
+_pytest_bdd_example = {}
+
+    @pytest.mark.usefixtures(*args)
+    def scenario_wrapper(request, _pytest_bdd_example):
+        scenario = templated_scenario.render(_pytest_bdd_example)
+&gt;       _execute_scenario(feature, scenario, request)
+
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:174: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:144: in _execute_scenario
+    _execute_step_function(request, scenario, step, step_func)
+/usr/lib/python3/dist-packages/pytest_bdd/scenario.py:114: in _execute_step_function
+    return_value = step_func(**kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+bdd = namespace(topic_data={}, fail_stream=&lt;test_managing_system._FailStatusStream object at 0x7fe485517560&gt;)
+sensor = 'the oximeter'
+adaptation_log = &lt;test_managing_system._AdaptationCommandLog object at 0x7fe484fef7a0&gt;
+persist_log = &lt;test_managing_system._PersistLog object at 0x7fe4842dd3a0&gt;
+
+    @given(parsers.parse("{sensor} is operating at an elevated sampling rate"))
+    def sensor_operating_at_elevated_rate(bdd, sensor, adaptation_log, persist_log):
+        _nodes_online(RELIABILITY_ENGINE_NODE, ENACTOR_NODE, PARAM_ADAPTER_NODE)
+        initial = _observe_sensor_rate(sensor)
+        since = adaptation_log.since_index()
+        stream = _FailStatusStream(SENSORS[sensor]["node"], interval=0.05)
+        bdd.fail_stream = stream
+        try:
+            stream.start()
+            reliability = _wait_for_degraded_reliability(sensor)
+            peak = adaptation_log.wait_for_peak_stable(since)
+&gt;           assert peak is not None, "BDD18: no frequency command during degradation"
+E           AssertionError: BDD18: no frequency command during degradation
+E           assert None is not None
+
+steps/test_managing_system.py:555: AssertionError</failure></testcase></testsuite></testsuites>

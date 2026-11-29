@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuite errors="0" failures="0" name="unittest.suite.TestSuite" tests="1" time="14.810"><testcase classname="rostest.runner.RosTest" name="testtest_enactor" time="14.8103" /><system-out>&lt;![CDATA[
+[ROSTEST]setup[/home/bsn/Documents/bsn2/src/sa-bsn/system_manager/enactor/test/unit/test_enactor.launch] run_id[bb7157de-eb4f-11f1-b534-080027591fd7] starting
+&amp;#x001B;[1mstarted roslaunch server http://bsn-virtualbox:42323/&amp;#x001B;[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /adaptation_parameter: cost
+ * /frequency: 5
+ * /kp: 150
+ * /rosdistro: melodic
+ * /rosversion: 1.14.13
+ * /test_module: /home/bsn/Documen...
+
+NODES
+  /
+    data_access (repository/data_access)
+    enactor (enactor/enactor)
+
+[ROSTEST]setup[/home/bsn/Documents/bsn2/src/sa-bsn/system_manager/enactor/test/unit/test_enactor.launch] run_id[bb7157de-eb4f-11f1-b534-080027591fd7] done
+[ROSTEST]Running test [test_enactor]
+&amp;#x001B;[1mROS_MASTER_URI=http://bsn-virtualbox:45775/&amp;#x001B;[0m
+&amp;#x001B;[1msetting /run_id to bb7157de-eb4f-11f1-b534-080027591fd7&amp;#x001B;[0m
+&amp;#x001B;[1mprocess[data_access-1]: started with pid [28034]&amp;#x001B;[0m
+&amp;#x001B;[1mprocess[enactor-2]: started with pid [28035]&amp;#x001B;[0m
+[ROSTEST]running test test_enactor
+&amp;#x001B;[1mprocess[test_enactor-3]: started with pid [28036]&amp;#x001B;[0m
+&amp;#x001B;[1m[test_enactor-3] process has finished cleanly
+log file: /home/bsn/Documents/bsn2/coverage_llvm/validacao_consecutiva_fBDw7SGz/rodada_3/roslogs/bb7157de-eb4f-11f1-b534-080027591fd7/test_enactor-3*.log&amp;#x001B;[0m
+[ROSTEST]test [test_enactor] finished
+[ROSTEST]test [test_enactor] results are in [/home/bsn/Documents/bsn2/coverage_llvm/validacao_consecutiva_fBDw7SGz/rodada_3/xml/enactor/rosunit-test_enactor.xml]
+[ROSTEST]test [test_enactor] results summary: 0 errors, 0 failures, 7 tests
+[ROSTEST][ROSTEST] test [test_enactor] done
+[ROSTEST]tearDown[/home/bsn/Documents/bsn2/src/sa-bsn/system_manager/enactor/test/unit/test_enactor.launch]
+shutting down processing monitor...
+[enactor-2] killing on exit
+[data_access-1] killing on exit
+... shutting down processing monitor complete
+[ROSTEST]rostest teardown /home/bsn/Documents/bsn2/src/sa-bsn/system_manager/enactor/test/unit/test_enactor.launch complete
+
+]]&gt;</system-out><system-err>&lt;![CDATA[
+
+]]&gt;</system-err></testsuite>

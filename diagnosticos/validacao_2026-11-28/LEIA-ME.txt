@@ -1,0 +1,44 @@
+EVIDÊNCIAS ROS1 E ROS2 — EXECUÇÕES DE 28/11/2026
+Publicação documental: 29/11/2026. Não houve nova execução nesta publicação.
+
+1. CONTEÚDO E TOTAIS
+
+ros1_consecutiva preserva integralmente validacao_consecutiva_fBDw7SGz, incluindo três rodadas, XML e saídas de catkin_test_results. Cada rodada tem 247 casos internos: 246 PASS e 1 XFAIL. Destes, 196 são testes de pacotes e 51 são BDD (50 PASS e 1 XFAIL).
+O resumo Catkin informa 367 porque a soma dos atributos tests inclui 247 casos internos, 29 executores rostest e os 91 gtests novamente no agregado testsuites. Os 247 foram obtidos contando cada elemento testcase interno uma vez. Não somar as três rodadas como casos distintos.
+
+ros1_paciente preserva validacao_paciente_DhGXqA: cinco casos aprovados; seis no resumo Catkin quando incluído o executor. Trata-se de validação posterior do teste de faixa, não de nova campanha completa. Não somar esses casos aos 247 nem atribuir o novo oráculo retroativamente às três rodadas.
+
+ros2_completa preserva validacao_paridade_6L0JaX, incluindo run_20261128T221255Z_sq5_8jvp, fontes, perfis coverage.py, XML, logs e HTML. Os casos internos totalizam 472: 452 PASS, 3 FAIL, 7 SKIP e 10 XFAIL. Pacotes: 421 (412 PASS, 7 SKIP, 2 XFAIL). BDD: 51 (40 PASS, 3 FAIL, 8 XFAIL). Os dez executores externos launch_testing não entram nesses totais.
+
+2. RESULTADOS E LIMITES
+
+BDD18 ROS2 falhou na preparação: nenhum comando de frequência durante a degradação; a redução da taxa não chegou a ser avaliada. BDD19 não observou comando em 10 s; BDD20 não observou comando na primeira janela de 5 s.
+BDD17 foi aprovado com mediana de 1,0004227647 para 1,0005820876 Hz e seis mensagens em cada janela antes e depois. O aumento estrito aceito pelo oráculo compartilhado com ROS1 não estabelece significância nem adaptação efetiva. Este PASS não invalida as falhas das execuções direcionadas anteriores.
+P03: 158,035 ms sem carga adicional e 148,114 ms com tráfego sintético de 20 Hz. O paciente já estava crítico, e a saída foi associada ao marcador da nova leitura. Não é prova da transição inicial para emergência, de um evento separado de detecção, nem de um limite universal de latência.
+BDD06 aprovado: correspondência dos campos de Status no canal /persist, sem comprovar armazenamento durável de leituras fisiológicas.
+Os XFAIL BDD incluem sete casos do injetor ausente e um de falha de persistência. Os dois XFAIL restantes pertencem aos testes de pacotes.
+
+3. COBERTURA DE PRODUÇÃO ROS2
+
+Pacotes: 2549/3147 linhas (81,00%), 596/888 ramos (67,12%).
+BDD: 2370/3147 linhas (75,31%), 532/888 ramos (59,91%).
+União: 2724/3147 linhas (86,56%), 673/888 ramos (75,79%).
+A métrica combinada de linhas e ramos do coverage.py é 84,19%; ela não é cobertura de linhas. Todos os relatórios esperados foram gerados; saída 1 devido às falhas de testes. Não foi recalculada aqui uma cobertura ROS1 nova.
+
+4. RASTREABILIDADE DAS FONTES
+
+ROS1 completo: commit.txt registra c673ee893a59c3b23588dec78b16685ce05df564 com alterações locais descritas em alteracoes_locais.txt. Esse arquivo é um diffstat, não um patch completo: o hash sozinho não reconstrói a fonte executada. O commit de publicação relacionado à revisão da suíte é 02093cc13bce0ca1da201cd3c1d7826c1300ade5, PR #24; não substitui a identificação original da campanha.
+https://github.com/richardjlv/bsn_/pull/24
+
+ROS1 paciente: o ajuste validado foi publicado em 94639b6928f375336426da4272e052f3332adeb3, PR #25. Esse resultado é complementar e posterior à campanha geral.
+https://github.com/richardjlv/bsn_/pull/25
+
+ROS2: fontes arquivadas e hashes originais em sources.tar.gz e manifest.json, dentro da campanha compactada. A conferência com o commit publicado 3fb9c528afd296f576fdf21224c96fe130cccd27 encontrou 233 arquivos coincidentes e nenhuma divergência. Dois arquivos adicionais do inventário são relatórios coverage.xml não versionados, não código. Conferência detalhada em conferencia_fontes_ros2.json.
+https://github.com/rdinizcal/bsn2/pull/47
+
+Os commits dos testes e o commit deste acervo têm funções distintas: o primeiro identifica código; o segundo identifica os resultados preservados. A fonte de tabelas deve citar este diretório em um commit fixo do bsn_traces.
+
+5. CONFERÊNCIA
+
+Executar python3 recontar.py neste diretório; a saída deve coincidir com resultados_recontados.json. Os inventários de cada pasta registram SHA-256 de todos os arquivos originais e do tar.gz. Cada membro regular dos arquivos compactados foi conferido byte a byte por SHA-256 contra a origem local. SHA256SUMS lista os arquivos publicados (exceto o próprio inventário).
+Nenhuma campanha antiga foi removida ou substituída. Os caminhos absolutos nos arquivos originais são registros históricos das máquinas de execução.

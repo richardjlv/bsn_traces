@@ -1,0 +1,48 @@
+[33m[ WARN] [1795903975.190517766]: Engine waiting for DataAccessRequest service to become available...[0m
+[33m[ WARN] [1795903977.085639686]: EngineRequest service advertised successfully![0m
+[31m[ERROR] [1795903982.221399951]: SENSOR FAILED: sensor accuracy fail[0m
+[31m[ERROR] [1795903984.118431320]: SENSOR FAILED: risk data out of boundaries[0m
+[31m[ERROR] [1795903984.118446219]: SENSOR FAILED: sensor accuracy fail[0m
+[31m[ERROR] [1795903986.037783701]: Failed to disconnect from effector.[0m
+[31m[ERROR] [1795903986.037943310]: Failed to disconnect from effector.[0m
+[0m[ INFO] [1795903975.238520693]: Inject [noise_factor=0.000952] at [g3t1_1].[0m
+[0m[ INFO] [1795903975.239050634]: Inject [noise_factor=0.001047] at [g3t1_2].[0m
+[0m[ INFO] [1795903975.239113833]: Inject [noise_factor=0.016572] at [g3t1_3].[0m
+[0m[ INFO] [1795903975.239131363]: Inject [noise_factor=0.069837] at [g3t1_4].[0m
+[0m[ INFO] [1795903975.239147271]: Inject [noise_factor=0.065597] at [g3t1_5].[0m
+[0m[ INFO] [1795903975.239162560]: Inject [noise_factor=0.032385] at [g3t1_6].[0m
+[0m[ INFO] [1795903976.906640199]: Inject [noise_factor=0.015845] at [g3t1_1].[0m
+[0m[ INFO] [1795903976.906670987]: Inject [noise_factor=0.005690] at [g3t1_2].[0m
+[0m[ INFO] [1795903976.906684621]: Inject [noise_factor=0.036019] at [g3t1_4].[0m
+[0m[ INFO] [1795903976.906697251]: Inject [noise_factor=0.058610] at [g3t1_5].[0m
+[0m[ INFO] [1795903978.573602414]: Inject [noise_factor=0.020433] at [g3t1_1].[0m
+[0m[ INFO] [1795903978.573632846]: Inject [noise_factor=0.020602] at [g3t1_2].[0m
+[0m[ INFO] [1795903980.240302254]: Inject [noise_factor=0.002421] at [g3t1_1].[0m
+[0m[ INFO] [1795903980.240328769]: Inject [noise_factor=0.006638] at [g3t1_2].[0m
+[0m[ INFO] [1795903980.240344080]: Inject [noise_factor=0.000212] at [g3t1_3].[0m
+[0m[ INFO] [1795903981.908676000]: Inject [noise_factor=0.016923] at [g3t1_1].[0m
+[0m[ INFO] [1795903981.908705574]: Inject [noise_factor=0.008910] at [g3t1_2].[0m
+[0m[ INFO] [1795903981.908719764]: Inject [noise_factor=0.021795] at [g3t1_3].[0m
+[0m[ INFO] [1795903983.581957265]: Inject [noise_factor=0.012648] at [g3t1_1].[0m
+[0m[ INFO] [1795903983.582050530]: Inject [noise_factor=0.011553] at [g3t1_2].[0m
+[0m[ INFO] [1795903985.249577929]: Inject [noise_factor=0.004890] at [g3t1_1].[0m
+[0m[ INFO] [1795903985.249600088]: Inject [noise_factor=0.012708] at [g3t1_2].[0m
+... logging to /home/bsn/Documents/bsn2/coverage_llvm/validacao_paciente_DhGXqA/roslogs/rostest-bsn-virtualbox-29696.log
+[ROSUNIT] Outputting test results to /home/bsn/Documents/bsn2/coverage_llvm/validacao_paciente_DhGXqA/xml/component/rostest-test_test_bdd_test_target_system.xml
+[Testcase: testtest_patient_ranges] ... ok
+
+[ROSTEST]-----------------------------------------------------------------------
+
+[component.rosunit-test_patient_ranges/test_the_patient_simulator_returns_a_current_value_for_each_monitored_vital_sign[blood oxygenation]][passed]
+[component.rosunit-test_patient_ranges/test_the_patient_simulator_returns_a_current_value_for_each_monitored_vital_sign[heart rate]][passed]
+[component.rosunit-test_patient_ranges/test_the_patient_simulator_returns_a_current_value_for_each_monitored_vital_sign[systolic blood pressure]][passed]
+[component.rosunit-test_patient_ranges/test_the_patient_simulator_returns_a_current_value_for_each_monitored_vital_sign[diastolic blood pressure]][passed]
+[component.rosunit-test_patient_ranges/test_the_patient_simulator_returns_a_current_value_for_each_monitored_vital_sign[blood glucose]][passed]
+
+SUMMARY
+[32m * RESULT: SUCCESS[0m
+ * TESTS: 5
+ * ERRORS: 0
+ * FAILURES: 0
+
+rostest log file is in /home/bsn/Documents/bsn2/coverage_llvm/validacao_paciente_DhGXqA/roslogs/rostest-bsn-virtualbox-29696.log

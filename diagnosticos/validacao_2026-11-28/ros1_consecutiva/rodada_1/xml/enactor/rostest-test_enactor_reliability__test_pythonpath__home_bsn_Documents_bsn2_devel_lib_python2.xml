@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuite errors="0" failures="0" name="unittest.suite.TestSuite" tests="1" time="13.221"><testcase classname="rostest.runner.RosTest" name="testtest_enactor_reliability" time="13.2213" /><system-out>&lt;![CDATA[
+[ROSTEST]setup[/home/bsn/Documents/bsn2/src/sa-bsn/system_manager/enactor/test/unit/test_enactor_reliability.launch] run_id[d9291ba8-eb4b-11f1-b534-080027591fd7] starting
+&amp;#x001B;[1mstarted roslaunch server http://bsn-virtualbox:37657/&amp;#x001B;[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /adaptation_parameter: reliability
+ * /frequency: 5
+ * /kp: 150
+ * /rosdistro: melodic
+ * /rosversion: 1.14.13
+ * /test_module: /home/bsn/Documen...
+
+NODES
+  /
+    data_access (repository/data_access)
+    enactor (enactor/enactor)
+
+[ROSTEST]setup[/home/bsn/Documents/bsn2/src/sa-bsn/system_manager/enactor/test/unit/test_enactor_reliability.launch] run_id[d9291ba8-eb4b-11f1-b534-080027591fd7] done
+[ROSTEST]Running test [test_enactor_reliability]
+&amp;#x001B;[1mROS_MASTER_URI=http://bsn-virtualbox:39097/&amp;#x001B;[0m
+&amp;#x001B;[1msetting /run_id to d9291ba8-eb4b-11f1-b534-080027591fd7&amp;#x001B;[0m
+&amp;#x001B;[1mprocess[data_access-1]: started with pid [7923]&amp;#x001B;[0m
+&amp;#x001B;[1mprocess[enactor-2]: started with pid [7924]&amp;#x001B;[0m
+[ROSTEST]running test test_enactor_reliability
+&amp;#x001B;[1mprocess[test_enactor_reliability-3]: started with pid [7925]&amp;#x001B;[0m
+&amp;#x001B;[1m[test_enactor_reliability-3] process has finished cleanly
+log file: /home/bsn/Documents/bsn2/coverage_llvm/validacao_consecutiva_fBDw7SGz/rodada_1/roslogs/d9291ba8-eb4b-11f1-b534-080027591fd7/test_enactor_reliability-3*.log&amp;#x001B;[0m
+[ROSTEST]test [test_enactor_reliability] finished
+[ROSTEST]test [test_enactor_reliability] results are in [/home/bsn/Documents/bsn2/coverage_llvm/validacao_consecutiva_fBDw7SGz/rodada_1/xml/enactor/rosunit-test_enactor_reliability.xml]
+[ROSTEST]test [test_enactor_reliability] results summary: 0 errors, 0 failures, 5 tests
+[ROSTEST][ROSTEST] test [test_enactor_reliability] done
+[ROSTEST]tearDown[/home/bsn/Documents/bsn2/src/sa-bsn/system_manager/enactor/test/unit/test_enactor_reliability.launch]
+shutting down processing monitor...
+[enactor-2] killing on exit
+[data_access-1] killing on exit
+... shutting down processing monitor complete
+[ROSTEST]rostest teardown /home/bsn/Documents/bsn2/src/sa-bsn/system_manager/enactor/test/unit/test_enactor_reliability.launch complete
+
+]]&gt;</system-out><system-err>&lt;![CDATA[
+
+]]&gt;</system-err></testsuite>

@@ -1,5 +1,7 @@
 # Cobertura geral das duas implementações
 
+Atualização de 29/11: [campanhas de 28/11 e validação complementar do paciente](../diagnosticos/validacao_2026-11-28/LEIA-ME.txt). ROS1: três rodadas com 246 PASS e 1 XFAIL em 247 casos internos cada. ROS2: 452 PASS, 3 FAIL, 7 SKIP e 10 XFAIL em 472 casos; cobertura de produção de 86,56% das linhas e 75,79% dos ramos. O PASS de BDD17 não demonstra aumento efetivo da taxa. As campanhas históricas abaixo permanecem preservadas.
+
 Aqui, ROS 1 corresponde ao projeto `bsn2` (legado), e ROS 2 ao projeto `bsn_ros2` (migrado).
 
 | Implementação | Campanha | Linhas no recorte de produção | Ramos |

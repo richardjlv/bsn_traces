@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuite errors="0" failures="0" name="unittest.suite.TestSuite" tests="1" time="15.281"><testcase classname="rostest.runner.RosTest" name="testtest_BSN_P03" time="15.2805" /><system-out>&lt;![CDATA[
+[ROSTEST]setup[/home/bsn/Documents/bsn2/src/sa-bsn/target_system/components/component/test/test_bdd/test_BSN-P03.launch] run_id[3f8f177e-eb4e-11f1-b534-080027591fd7] starting
+&amp;#x001B;[1mstarted roslaunch server http://bsn-virtualbox:41827/&amp;#x001B;[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /frequency: 6
+ * /rosdistro: melodic
+ * /rosversion: 1.14.13
+ * /test_module: /home/bsn/Documen...
+
+NODES
+  /
+    collector (probe/collector)
+    g4t1 (component/g4t1)
+    param_adapter (effector/param_adapter)
+
+[ROSTEST]setup[/home/bsn/Documents/bsn2/src/sa-bsn/target_system/components/component/test/test_bdd/test_BSN-P03.launch] run_id[3f8f177e-eb4e-11f1-b534-080027591fd7] done
+[ROSTEST]Running test [test_BSN_P03]
+&amp;#x001B;[1mROS_MASTER_URI=http://bsn-virtualbox:42263/&amp;#x001B;[0m
+&amp;#x001B;[1msetting /run_id to 3f8f177e-eb4e-11f1-b534-080027591fd7&amp;#x001B;[0m
+&amp;#x001B;[1mprocess[collector-1]: started with pid [20582]&amp;#x001B;[0m
+&amp;#x001B;[1mprocess[param_adapter-2]: started with pid [20583]&amp;#x001B;[0m
+&amp;#x001B;[1mprocess[g4t1-3]: started with pid [20585]&amp;#x001B;[0m
+[ROSTEST]running test test_BSN_P03
+&amp;#x001B;[1mprocess[test_BSN_P03-4]: started with pid [20599]&amp;#x001B;[0m
+&amp;#x001B;[1m[test_BSN_P03-4] process has finished cleanly
+log file: /home/bsn/Documents/bsn2/coverage_llvm/validacao_consecutiva_fBDw7SGz/rodada_2/roslogs/3f8f177e-eb4e-11f1-b534-080027591fd7/test_BSN_P03-4*.log&amp;#x001B;[0m
+[ROSTEST]test [test_BSN_P03] finished
+[ROSTEST]test [test_BSN_P03] results are in [/home/bsn/Documents/bsn2/coverage_llvm/validacao_consecutiva_fBDw7SGz/rodada_2/xml/component/rosunit-test_BSN_P03.xml]
+[ROSTEST]test [test_BSN_P03] results summary: 0 errors, 0 failures, 2 tests
+[ROSTEST][ROSTEST] test [test_BSN_P03] done
+[ROSTEST]tearDown[/home/bsn/Documents/bsn2/src/sa-bsn/target_system/components/component/test/test_bdd/test_BSN-P03.launch]
+shutting down processing monitor...
+[g4t1-3] killing on exit
+[param_adapter-2] killing on exit
+[collector-1] killing on exit
+... shutting down processing monitor complete
+[ROSTEST]rostest teardown /home/bsn/Documents/bsn2/src/sa-bsn/target_system/components/component/test/test_bdd/test_BSN-P03.launch complete
+
+]]&gt;</system-out><system-err>&lt;![CDATA[
+
+]]&gt;</system-err></testsuite>

@@ -1,0 +1,8 @@
+ROS2 — suíte completa com cobertura
+{"passed": 452, "skip": 7, "xfail": 10, "failure": 3}
+Total sem duplicar executores BDD: 472
+Cobertura produção: linhas 86.56%, ramos 75.79%, combinada 84.19%
+Falhas: BDD18 (sem comando no preparo), BDD19 (10 s), BDD20 (primeira janela de 5 s).
+BDD17 passou com mediana 1.0004227647 -> 1.0005820876 Hz; seis mensagens por janela antes/depois. O oráculo apenas exige aumento estrito; essa oscilação não demonstra adaptação efetiva e revela fragilidade compartilhada com o ROS1.
+P03: 158.035 ms sem carga adicional; 148.114 ms sob 20 Hz.
+Todos os relatórios esperados presentes; nenhum erro na geração da cobertura. Código de saída 1 por falhas nos testes.
