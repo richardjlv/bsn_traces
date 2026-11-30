@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuite errors="0" failures="0" name="unittest.suite.TestSuite" tests="1" time="0.820"><testcase classname="rostest.runner.RosTest" name="testshutdown_signals" time="0.8196" /><system-out>&lt;![CDATA[
+[ROSTEST]setup[/home/bsn/validacao_sinais_sem_correcao_VRmhDq8F/workspace/src/archlib/test/shutdown_signals.launch] run_id[c5a68dae-ec63-11f1-86b0-080027591fd7] starting
+&amp;#x001B;[1mstarted roslaunch server http://bsn-virtualbox:38615/&amp;#x001B;[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /rosdistro: melodic
+ * /rosversion: 1.14.13
+
+NODES
+
+[ROSTEST]setup[/home/bsn/validacao_sinais_sem_correcao_VRmhDq8F/workspace/src/archlib/test/shutdown_signals.launch] run_id[c5a68dae-ec63-11f1-86b0-080027591fd7] done
+[ROSTEST]Running test [shutdown_signals]
+&amp;#x001B;[1mROS_MASTER_URI=http://bsn-virtualbox:35745/&amp;#x001B;[0m
+&amp;#x001B;[1msetting /run_id to c5a68dae-ec63-11f1-86b0-080027591fd7&amp;#x001B;[0m
+[ROSTEST]running test shutdown_signals
+&amp;#x001B;[1mprocess[shutdown_signals-1]: started with pid [11200]&amp;#x001B;[0m
+[ROSTEST]test [shutdown_signals] finished
+[ROSTEST]test [shutdown_signals] results are in [/home/bsn/validacao_sinais_sem_correcao_VRmhDq8F/xml/archlib/rosunit-shutdown_signals.xml]
+[ROSTEST]test [shutdown_signals] results summary: 0 errors, 2 failures, 2 tests
+[ROSTEST][ROSTEST] test [shutdown_signals] done
+[ROSTEST]tearDown[/home/bsn/validacao_sinais_sem_correcao_VRmhDq8F/workspace/src/archlib/test/shutdown_signals.launch]
+shutting down processing monitor...
+... shutting down processing monitor complete
+[ROSTEST]rostest teardown /home/bsn/validacao_sinais_sem_correcao_VRmhDq8F/workspace/src/archlib/test/shutdown_signals.launch complete
+
+]]&gt;</system-out><system-err>&lt;![CDATA[
+&amp;#x001B;[31m[shutdown_signals-1] process has died [pid 11200, exit code 1, cmd /home/bsn/validacao_sinais_sem_correcao_VRmhDq8F/workspace/src/archlib/test/test_shutdown_signals.py --gtest_output=xml:/home/bsn/validacao_sinais_sem_correcao_VRmhDq8F/xml/archlib/rosunit-shutdown_signals.xml __name:=shutdown_signals __log:=/home/bsn/validacao_sinais_sem_correcao_VRmhDq8F/roslogs/c5a68dae-ec63-11f1-86b0-080027591fd7/shutdown_signals-1.log].
+log file: /home/bsn/validacao_sinais_sem_correcao_VRmhDq8F/roslogs/c5a68dae-ec63-11f1-86b0-080027591fd7/shutdown_signals-1*.log&amp;#x001B;[0m
+
+]]&gt;</system-err></testsuite>

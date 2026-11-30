@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuite errors="0" failures="0" name="unittest.suite.TestSuite" tests="1" time="0.950"><testcase classname="rostest.runner.RosTest" name="testcontroller_margin" time="0.9498" /><system-out>&lt;![CDATA[
+[ROSTEST]setup[/home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/src/sa-bsn/system_manager/enactor/test/unit/controller_margin_test.launch] run_id[fb6782ce-ecfc-11f1-86b0-080027591fd7] starting
+&amp;#x001B;[1mstarted roslaunch server http://bsn-virtualbox:33931/&amp;#x001B;[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /rosdistro: melodic
+ * /rosversion: 1.14.13
+
+NODES
+
+[ROSTEST]setup[/home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/src/sa-bsn/system_manager/enactor/test/unit/controller_margin_test.launch] run_id[fb6782ce-ecfc-11f1-86b0-080027591fd7] done
+[ROSTEST]Running test [controller_margin]
+&amp;#x001B;[1mROS_MASTER_URI=http://bsn-virtualbox:42583/&amp;#x001B;[0m
+&amp;#x001B;[1msetting /run_id to fb6782ce-ecfc-11f1-86b0-080027591fd7&amp;#x001B;[0m
+[ROSTEST]running test controller_margin
+&amp;#x001B;[1mprocess[controller_margin-1]: started with pid [10265]&amp;#x001B;[0m
+[ROSTEST]test [controller_margin] finished
+[ROSTEST]test [controller_margin] results are in [/home/bsn/validacao_margem_sem_correcao_zUREnPsg/xml/enactor/rosunit-controller_margin.xml]
+[ROSTEST]test [controller_margin] results summary: 0 errors, 3 failures, 3 tests
+[ROSTEST][ROSTEST] test [controller_margin] done
+[ROSTEST]tearDown[/home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/src/sa-bsn/system_manager/enactor/test/unit/controller_margin_test.launch]
+shutting down processing monitor...
+... shutting down processing monitor complete
+[ROSTEST]rostest teardown /home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/src/sa-bsn/system_manager/enactor/test/unit/controller_margin_test.launch complete
+
+]]&gt;</system-out><system-err>&lt;![CDATA[
+&amp;#x001B;[31m[controller_margin-1] process has died [pid 10265, exit code 1, cmd /home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/devel/lib/enactor/controller_margin_test --gtest_output=xml:/home/bsn/validacao_margem_sem_correcao_zUREnPsg/xml/enactor/rosunit-controller_margin.xml __name:=controller_margin __log:=/home/bsn/validacao_margem_sem_correcao_zUREnPsg/roslogs/fb6782ce-ecfc-11f1-86b0-080027591fd7/controller_margin-1.log].
+log file: /home/bsn/validacao_margem_sem_correcao_zUREnPsg/roslogs/fb6782ce-ecfc-11f1-86b0-080027591fd7/controller_margin-1*.log&amp;#x001B;[0m
+
+]]&gt;</system-err></testsuite>

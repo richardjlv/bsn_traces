@@ -1,0 +1,372 @@
+-- The C compiler identification is GNU 7.5.0
+-- The CXX compiler identification is GNU 7.5.0
+-- Check for working C compiler: /usr/bin/cc
+-- Check for working C compiler: /usr/bin/cc -- works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Check for working CXX compiler: /usr/bin/c++
+-- Check for working CXX compiler: /usr/bin/c++ -- works
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Using CATKIN_DEVEL_PREFIX: /home/bsn/validacao_engine_loop_TsGrXEag/workspace/devel
+-- Using CMAKE_PREFIX_PATH: /opt/ros/melodic
+-- This workspace overlays: /opt/ros/melodic
+-- Found PythonInterp: /usr/bin/python2 (found suitable version "2.7.17", minimum required is "2") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python2
+-- Using Debian Python package layout
+-- Using empy: /usr/bin/empy
+-- Using CATKIN_ENABLE_TESTING: ON
+-- Call enable_testing()
+-- Using CATKIN_TEST_RESULTS_DIR: /home/bsn/validacao_engine_loop_TsGrXEag/xml
+-- Forcing gtest/gmock from source, though one was otherwise available.
+-- Found gtest sources under '/usr/src/googletest': gtests will be built
+-- Found gmock sources under '/usr/src/googletest': gmock will be built
+-- Found PythonInterp: /usr/bin/python2 (found version "2.7.17") 
+-- Found Threads: TRUE  
+-- Using Python nosetests: /usr/bin/nosetests-2.7
+-- catkin 0.7.29
+-- BUILD_SHARED_LIBS is on
+-- BUILD_SHARED_LIBS is on
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- ~~  traversing 14 packages in topological order:
+-- ~~  - lepton
+-- ~~  - libbsn
+-- ~~  - messages
+-- ~~  - services
+-- ~~  - archlib
+-- ~~  - component
+-- ~~  - effector
+-- ~~  - enactor
+-- ~~  - injector
+-- ~~  - logging_infrastructure
+-- ~~  - patient
+-- ~~  - probe
+-- ~~  - repository
+-- ~~  - adaptation_engine
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- +++ processing catkin package: 'lepton'
+-- ==> add_subdirectory(lepton)
+-- +++ processing catkin package: 'libbsn'
+-- ==> add_subdirectory(libbsn)
+-- +++ processing catkin package: 'messages'
+-- ==> add_subdirectory(sa-bsn/messages)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- messages: 4 messages, 0 services
+-- +++ processing catkin package: 'services'
+-- ==> add_subdirectory(sa-bsn/services)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- services: 0 messages, 1 services
+-- +++ processing catkin package: 'archlib'
+-- ==> add_subdirectory(archlib)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- archlib: 8 messages, 3 services
+-- +++ processing catkin package: 'component'
+-- ==> add_subdirectory(sa-bsn/target_system/components/component)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+CMake Warning (dev) at /opt/ros/melodic/share/catkin/cmake/catkin_libraries.cmake:130 (if):
+  Policy CMP0054 is not set: Only interpret if() arguments as variables or
+  keywords when unquoted.  Run "cmake --help-policy CMP0054" for policy
+  details.  Use the cmake_policy command to set the policy and suppress this
+  warning.
+
+  Quoted variables like "component" will no longer be dereferenced when the
+  policy is set to NEW.  Since the policy is not set the OLD behavior will be
+  used.
+Call Stack (most recent call first):
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:258 (catkin_replace_imported_library_targets)
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:102 (_catkin_package)
+  sa-bsn/target_system/components/component/CMakeLists.txt:10 (CATKIN_PACKAGE)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/melodic/share/catkin/cmake/catkin_libraries.cmake:79 (if):
+  Policy CMP0054 is not set: Only interpret if() arguments as variables or
+  keywords when unquoted.  Run "cmake --help-policy CMP0054" for policy
+  details.  Use the cmake_policy command to set the policy and suppress this
+  warning.
+
+  Quoted variables like "component" will no longer be dereferenced when the
+  policy is set to NEW.  Since the policy is not set the OLD behavior will be
+  used.
+Call Stack (most recent call first):
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:261 (catkin_pack_libraries_with_build_configuration)
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:102 (_catkin_package)
+  sa-bsn/target_system/components/component/CMakeLists.txt:10 (CATKIN_PACKAGE)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/melodic/share/catkin/cmake/list_append_deduplicate.cmake:10 (if):
+  Policy CMP0054 is not set: Only interpret if() arguments as variables or
+  keywords when unquoted.  Run "cmake --help-policy CMP0054" for policy
+  details.  Use the cmake_policy command to set the policy and suppress this
+  warning.
+
+  Quoted variables like "component" will no longer be dereferenced when the
+  policy is set to NEW.  Since the policy is not set the OLD behavior will be
+  used.
+Call Stack (most recent call first):
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:264 (list_append_deduplicate)
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:102 (_catkin_package)
+  sa-bsn/target_system/components/component/CMakeLists.txt:10 (CATKIN_PACKAGE)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:319 (if):
+  Policy CMP0054 is not set: Only interpret if() arguments as variables or
+  keywords when unquoted.  Run "cmake --help-policy CMP0054" for policy
+  details.  Use the cmake_policy command to set the policy and suppress this
+  warning.
+
+  Quoted variables like "component" will no longer be dereferenced when the
+  policy is set to NEW.  Since the policy is not set the OLD behavior will be
+  used.
+Call Stack (most recent call first):
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:102 (_catkin_package)
+  sa-bsn/target_system/components/component/CMakeLists.txt:10 (CATKIN_PACKAGE)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- +++ processing catkin package: 'effector'
+-- ==> add_subdirectory(sa-bsn/target_system/effectors/param_adapter)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'enactor'
+-- ==> add_subdirectory(sa-bsn/system_manager/enactor)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'injector'
+-- ==> add_subdirectory(sa-bsn/simulation/injector)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'logging_infrastructure'
+-- ==> add_subdirectory(sa-bsn/logging_infrastructure/logger)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'patient'
+-- ==> add_subdirectory(sa-bsn/environment/patient)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'probe'
+-- ==> add_subdirectory(sa-bsn/target_system/probes/collector)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'repository'
+-- ==> add_subdirectory(sa-bsn/knowledge_repository/data_access)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'adaptation_engine'
+-- ==> add_subdirectory(sa-bsn/system_manager/adaptation_engine)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/bsn/validacao_engine_loop_TsGrXEag/workspace/build
+Scanning dependencies of target _messages_generate_messages_check_deps_TargetSystemData
+Scanning dependencies of target _messages_generate_messages_check_deps_SensorData
+Scanning dependencies of target lepton
+[  0%] Building CXX object lepton/CMakeFiles/lepton.dir/src/CompiledExpression.cpp.o
+[  0%] Built target _messages_generate_messages_check_deps_TargetSystemData
+[  0%] Built target _messages_generate_messages_check_deps_SensorData
+Scanning dependencies of target _messages_generate_messages_check_deps_ReconfigurationCommand
+Scanning dependencies of target std_msgs_generate_messages_lisp
+[  0%] Built target std_msgs_generate_messages_lisp
+[  1%] Building CXX object lepton/CMakeFiles/lepton.dir/src/ExpressionProgram.cpp.o
+[  1%] Built target _messages_generate_messages_check_deps_ReconfigurationCommand
+Scanning dependencies of target _messages_generate_messages_check_deps_CommandControl
+[  1%] Built target _messages_generate_messages_check_deps_CommandControl
+Scanning dependencies of target std_msgs_generate_messages_py
+[  1%] Built target std_msgs_generate_messages_py
+Scanning dependencies of target std_msgs_generate_messages_nodejs
+[  1%] Built target std_msgs_generate_messages_nodejs
+Scanning dependencies of target std_msgs_generate_messages_cpp
+[  1%] Built target std_msgs_generate_messages_cpp
+Scanning dependencies of target std_msgs_generate_messages_eus
+[  1%] Built target std_msgs_generate_messages_eus
+Scanning dependencies of target _services_generate_messages_check_deps_PatientData
+[  1%] Built target _services_generate_messages_check_deps_PatientData
+Scanning dependencies of target _archlib_generate_messages_check_deps_EffectorRegister
+[  1%] Built target _archlib_generate_messages_check_deps_EffectorRegister
+Scanning dependencies of target _archlib_generate_messages_check_deps_Strategy
+[  1%] Built target _archlib_generate_messages_check_deps_Strategy
+Scanning dependencies of target _archlib_generate_messages_check_deps_Persist
+[  1%] Built target _archlib_generate_messages_check_deps_Persist
+Scanning dependencies of target _archlib_generate_messages_check_deps_Uncertainty
+[  1%] Built target _archlib_generate_messages_check_deps_Uncertainty
+[  1%] Building CXX object lepton/CMakeFiles/lepton.dir/src/ExpressionTreeNode.cpp.o
+[  2%] Building CXX object lepton/CMakeFiles/lepton.dir/src/Operation.cpp.o
+[  2%] Building CXX object lepton/CMakeFiles/lepton.dir/src/ParsedExpression.cpp.o
+[  3%] Building CXX object lepton/CMakeFiles/lepton.dir/src/Parser.cpp.o
+Scanning dependencies of target _archlib_generate_messages_check_deps_Status
+[  3%] Built target _archlib_generate_messages_check_deps_Status
+Scanning dependencies of target _archlib_generate_messages_check_deps_DataAccessRequest
+[  3%] Built target _archlib_generate_messages_check_deps_DataAccessRequest
+Scanning dependencies of target _archlib_generate_messages_check_deps_AdaptationCommand
+[  3%] Built target _archlib_generate_messages_check_deps_AdaptationCommand
+Scanning dependencies of target _archlib_generate_messages_check_deps_EnergyStatus
+[  3%] Built target _archlib_generate_messages_check_deps_EnergyStatus
+Scanning dependencies of target _archlib_generate_messages_check_deps_Event
+[  3%] Built target _archlib_generate_messages_check_deps_Event
+Scanning dependencies of target _archlib_generate_messages_check_deps_EngineRequest
+Scanning dependencies of target _archlib_generate_messages_check_deps_Exception
+[  3%] Built target _archlib_generate_messages_check_deps_EngineRequest
+[  3%] Built target _archlib_generate_messages_check_deps_Exception
+Scanning dependencies of target messages_generate_messages_lisp
+Scanning dependencies of target messages_generate_messages_py
+[  4%] Generating Lisp code from messages/SensorData.msg
+[  4%] Generating Python from MSG messages/SensorData
+[  4%] Generating Lisp code from messages/ReconfigurationCommand.msg
+[  5%] Generating Lisp code from messages/CommandControl.msg
+[  5%] Generating Lisp code from messages/TargetSystemData.msg
+[  5%] Built target messages_generate_messages_lisp
+[  7%] Generating Python from MSG messages/ReconfigurationCommand
+Scanning dependencies of target messages_generate_messages_nodejs
+[  8%] Linking CXX shared library /home/bsn/validacao_engine_loop_TsGrXEag/workspace/devel/lib/liblepton.so
+[  8%] Generating Javascript code from messages/SensorData.msg
+[  8%] Generating Javascript code from messages/ReconfigurationCommand.msg
+[  8%] Generating Javascript code from messages/CommandControl.msg
+[  9%] Generating Javascript code from messages/TargetSystemData.msg
+[  9%] Generating Python from MSG messages/CommandControl
+[  9%] Built target messages_generate_messages_nodejs
+[  9%] Built target lepton
+Scanning dependencies of target messages_generate_messages_cpp
+[  9%] Generating C++ code from messages/SensorData.msg
+Scanning dependencies of target messages_generate_messages_eus
+[  9%] Generating EusLisp code from messages/SensorData.msg
+[ 10%] Generating EusLisp code from messages/ReconfigurationCommand.msg
+[ 11%] Generating Python from MSG messages/TargetSystemData
+[ 12%] Generating C++ code from messages/ReconfigurationCommand.msg
+[ 12%] Generating EusLisp code from messages/CommandControl.msg
+[ 14%] Generating EusLisp code from messages/TargetSystemData.msg
+[ 14%] Generating EusLisp manifest code for messages
+[ 14%] Generating Python msg __init__.py for messages
+[ 14%] Generating C++ code from messages/CommandControl.msg
+[ 14%] Built target messages_generate_messages_py
+Scanning dependencies of target services_generate_messages_lisp
+[ 14%] Generating Lisp code from services/PatientData.srv
+[ 15%] Generating C++ code from messages/TargetSystemData.msg
+[ 15%] Built target services_generate_messages_lisp
+Scanning dependencies of target services_generate_messages_eus
+[ 15%] Generating EusLisp code from services/PatientData.srv
+[ 16%] Generating EusLisp manifest code for services
+[ 16%] Built target messages_generate_messages_eus
+Scanning dependencies of target services_generate_messages_nodejs
+[ 17%] Generating Javascript code from services/PatientData.srv
+[ 17%] Built target messages_generate_messages_cpp
+Scanning dependencies of target services_generate_messages_cpp
+[ 18%] Generating C++ code from services/PatientData.srv
+[ 18%] Built target services_generate_messages_nodejs
+Scanning dependencies of target services_generate_messages_py
+[ 18%] Generating Python code from SRV services/PatientData
+[ 20%] Generating Python srv __init__.py for services
+[ 20%] Built target services_generate_messages_eus
+Scanning dependencies of target archlib_generate_messages_py
+[ 21%] Generating Python from MSG archlib/Persist
+[ 21%] Built target services_generate_messages_cpp
+Scanning dependencies of target archlib_generate_messages_nodejs
+[ 22%] Generating Javascript code from archlib/Persist.msg
+[ 22%] Built target services_generate_messages_py
+[ 22%] Generating Javascript code from archlib/Status.msg
+[ 22%] Generating Python from MSG archlib/Status
+[ 23%] Generating Javascript code from archlib/EnergyStatus.msg
+[ 23%] Generating Javascript code from archlib/Uncertainty.msg
+[ 24%] Generating Python from MSG archlib/EnergyStatus
+[ 24%] Generating Javascript code from archlib/Strategy.msg
+[ 24%] Generating Python from MSG archlib/Uncertainty
+[ 25%] Generating Javascript code from archlib/AdaptationCommand.msg
+[ 27%] Generating Python from MSG archlib/Strategy
+[ 27%] Generating Javascript code from archlib/Exception.msg
+[ 27%] Generating Python from MSG archlib/AdaptationCommand
+[ 28%] Generating Javascript code from archlib/Event.msg
+[ 28%] Generating Javascript code from archlib/DataAccessRequest.srv
+[ 29%] Generating Javascript code from archlib/EngineRequest.srv
+[ 29%] Generating Javascript code from archlib/EffectorRegister.srv
+[ 29%] Generating Python from MSG archlib/Exception
+[ 30%] Generating Python from MSG archlib/Event
+[ 30%] Built target archlib_generate_messages_nodejs
+Scanning dependencies of target archlib_generate_messages_lisp
+[ 30%] Generating Lisp code from archlib/Persist.msg
+[ 31%] Generating Lisp code from archlib/Status.msg
+[ 31%] Generating Lisp code from archlib/EnergyStatus.msg
+[ 32%] Generating Lisp code from archlib/Uncertainty.msg
+[ 32%] Generating Python code from SRV archlib/DataAccessRequest
+[ 34%] Generating Python code from SRV archlib/EngineRequest
+[ 34%] Generating Lisp code from archlib/Strategy.msg
+[ 35%] Generating Lisp code from archlib/AdaptationCommand.msg
+[ 35%] Generating Lisp code from archlib/Exception.msg
+[ 36%] Generating Lisp code from archlib/Event.msg
+[ 36%] Generating Python code from SRV archlib/EffectorRegister
+[ 36%] Generating Lisp code from archlib/DataAccessRequest.srv
+Scanning dependencies of target archlib_generate_messages_cpp
+[ 37%] Generating C++ code from archlib/Persist.msg
+[ 38%] Generating Lisp code from archlib/EngineRequest.srv
+[ 38%] Generating Lisp code from archlib/EffectorRegister.srv
+[ 38%] Built target archlib_generate_messages_lisp
+Scanning dependencies of target archlib_generate_messages_eus
+[ 40%] Generating EusLisp code from archlib/Persist.msg
+[ 41%] Generating Python msg __init__.py for archlib
+[ 41%] Generating EusLisp code from archlib/Status.msg
+[ 41%] Generating C++ code from archlib/Status.msg
+[ 42%] Generating EusLisp code from archlib/EnergyStatus.msg
+[ 42%] Generating Python srv __init__.py for archlib
+[ 42%] Generating EusLisp code from archlib/Uncertainty.msg
+[ 43%] Generating C++ code from archlib/EnergyStatus.msg
+[ 44%] Generating EusLisp code from archlib/Strategy.msg
+[ 44%] Generating EusLisp code from archlib/AdaptationCommand.msg
+[ 44%] Built target archlib_generate_messages_py
+Scanning dependencies of target archlib
+[ 44%] Building CXX object archlib/CMakeFiles/archlib.dir/src/ROSComponent.cpp.o
+[ 45%] Generating EusLisp code from archlib/Exception.msg
+[ 45%] Generating C++ code from archlib/Uncertainty.msg
+[ 45%] Generating EusLisp code from archlib/Event.msg
+[ 47%] Generating EusLisp code from archlib/DataAccessRequest.srv
+[ 48%] Generating C++ code from archlib/Strategy.msg
+[ 48%] Generating EusLisp code from archlib/EngineRequest.srv
+[ 49%] Generating EusLisp code from archlib/EffectorRegister.srv
+[ 49%] Generating EusLisp manifest code for archlib
+[ 49%] Generating C++ code from archlib/AdaptationCommand.msg
+[ 50%] Generating C++ code from archlib/Exception.msg
+[ 50%] Built target archlib_generate_messages_eus
+[ 50%] Building CXX object archlib/CMakeFiles/archlib.dir/src/ROSComponentDescriptor.cpp.o
+[ 50%] Generating C++ code from archlib/Event.msg
+[ 50%] Generating C++ code from archlib/DataAccessRequest.srv
+[ 51%] Building CXX object archlib/CMakeFiles/archlib.dir/src/target_system/Component.cpp.o
+[ 52%] Generating C++ code from archlib/EngineRequest.srv
+In file included from /home/bsn/validacao_engine_loop_TsGrXEag/workspace/src/archlib/src/target_system/Component.cpp:1:0:
+/home/bsn/validacao_engine_loop_TsGrXEag/workspace/src/archlib/include/archlib/target_system/Component.hpp:13:10: fatal error: archlib/EffectorRegister.h: No such file or directory
+ #include "archlib/EffectorRegister.h"
+          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+[ 52%] Generating C++ code from archlib/EffectorRegister.srv
+archlib/CMakeFiles/archlib.dir/build.make:110: recipe for target 'archlib/CMakeFiles/archlib.dir/src/target_system/Component.cpp.o' failed
+make[2]: *** [archlib/CMakeFiles/archlib.dir/src/target_system/Component.cpp.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+Scanning dependencies of target libbsn
+[ 54%] Building CXX object libbsn/CMakeFiles/libbsn.dir/src/configuration/SensorConfiguration.cpp.o
+CMakeFiles/Makefile2:3099: recipe for target 'archlib/CMakeFiles/archlib.dir/all' failed
+make[1]: *** [archlib/CMakeFiles/archlib.dir/all] Error 2
+make[1]: *** Waiting for unfinished jobs....
+[ 54%] Building CXX object libbsn/CMakeFiles/libbsn.dir/src/filters/MovingAverage.cpp.o
+[ 55%] Building CXX object libbsn/CMakeFiles/libbsn.dir/src/generator/DataGenerator.cpp.o
+[ 55%] Built target archlib_generate_messages_cpp
+[ 55%] Building CXX object libbsn/CMakeFiles/libbsn.dir/src/generator/Markov.cpp.o
+[ 56%] Building CXX object libbsn/CMakeFiles/libbsn.dir/src/goalmodel/Context.cpp.o
+[ 56%] Building CXX object libbsn/CMakeFiles/libbsn.dir/src/goalmodel/Goal.cpp.o
+[ 56%] Building CXX object libbsn/CMakeFiles/libbsn.dir/src/goalmodel/GoalTree.cpp.o
+[ 57%] Building CXX object libbsn/CMakeFiles/libbsn.dir/src/goalmodel/LeafTask.cpp.o
+[ 57%] Building CXX object libbsn/CMakeFiles/libbsn.dir/src/goalmodel/Node.cpp.o
+[ 58%] Building CXX object libbsn/CMakeFiles/libbsn.dir/src/goalmodel/Property.cpp.o
+[ 58%] Building CXX object libbsn/CMakeFiles/libbsn.dir/src/goalmodel/Task.cpp.o
+[ 60%] Building CXX object libbsn/CMakeFiles/libbsn.dir/src/model/Formula.cpp.o
+[ 60%] Building CXX object libbsn/CMakeFiles/libbsn.dir/src/processor/Processor.cpp.o
+[ 61%] Building CXX object libbsn/CMakeFiles/libbsn.dir/src/range/Range.cpp.o
+[ 61%] Building CXX object libbsn/CMakeFiles/libbsn.dir/src/resource/Battery.cpp.o
+[ 62%] Building CXX object libbsn/CMakeFiles/libbsn.dir/src/time/TimeData.cpp.o
+[ 62%] Building CXX object libbsn/CMakeFiles/libbsn.dir/src/utils/utils.cpp.o
+[ 63%] Linking CXX shared library /home/bsn/validacao_engine_loop_TsGrXEag/workspace/devel/lib/liblibbsn.so
+[ 63%] Built target libbsn
+Makefile:140: recipe for target 'all' failed
+make: *** [all] Error 2
+Base path: /home/bsn/validacao_engine_loop_TsGrXEag/workspace
+Source space: /home/bsn/validacao_engine_loop_TsGrXEag/workspace/src
+Build space: /home/bsn/validacao_engine_loop_TsGrXEag/workspace/build
+Devel space: /home/bsn/validacao_engine_loop_TsGrXEag/workspace/devel
+Install space: /home/bsn/validacao_engine_loop_TsGrXEag/workspace/install
+####
+#### Running command: "cmake /home/bsn/validacao_engine_loop_TsGrXEag/workspace/src -DCATKIN_ENABLE_TESTING=ON -DCATKIN_TEST_RESULTS_DIR=/home/bsn/validacao_engine_loop_TsGrXEag/xml -DCATKIN_DEVEL_PREFIX=/home/bsn/validacao_engine_loop_TsGrXEag/workspace/devel -DCMAKE_INSTALL_PREFIX=/home/bsn/validacao_engine_loop_TsGrXEag/workspace/install -G Unix Makefiles" in "/home/bsn/validacao_engine_loop_TsGrXEag/workspace/build"
+####
+####
+#### Running command: "make -j3 -l3" in "/home/bsn/validacao_engine_loop_TsGrXEag/workspace/build"
+####
+Invoking "make -j3 -l3" failed

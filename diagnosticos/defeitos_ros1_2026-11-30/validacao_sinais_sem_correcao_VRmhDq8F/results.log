@@ -1,0 +1,33 @@
+Full test results for 'archlib/rosunit-shutdown_signals.xml'
+-------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<testsuite errors="0" failures="2" name="unittest.suite.TestSuite" tests="2" time="0.255"><testcase classname="__main__.ShutdownSignals" name="test_sigint_runs_teardown_and_exits_normally" time="0.1274"><failure type="AssertionError">Abnormal termination: 
+  File "/usr/lib/python2.7/unittest/case.py", line 329, in run
+    testMethod()
+  File "/home/bsn/validacao_sinais_sem_correcao_VRmhDq8F/workspace/src/archlib/test/test_shutdown_signals.py", line 54, in test_sigint_runs_teardown_and_exits_normally
+    self.check_shutdown(signal.SIGINT)
+  File "/home/bsn/validacao_sinais_sem_correcao_VRmhDq8F/workspace/src/archlib/test/test_shutdown_signals.py", line 41, in check_shutdown
+    self.assertEqual(0, process.returncode, 'Abnormal termination: ' + output)
+  File "/usr/lib/python2.7/unittest/case.py", line 513, in assertEqual
+    assertion_func(first, second, msg=msg)
+  File "/usr/lib/python2.7/unittest/case.py", line 506, in _baseAssertEqual
+    raise self.failureException(msg)
+</failure></testcase><testcase classname="__main__.ShutdownSignals" name="test_sigterm_runs_teardown_and_exits_normally" time="0.1270"><failure type="AssertionError">Abnormal termination: 
+  File "/usr/lib/python2.7/unittest/case.py", line 329, in run
+    testMethod()
+  File "/home/bsn/validacao_sinais_sem_correcao_VRmhDq8F/workspace/src/archlib/test/test_shutdown_signals.py", line 57, in test_sigterm_runs_teardown_and_exits_normally
+    self.check_shutdown(signal.SIGTERM)
+  File "/home/bsn/validacao_sinais_sem_correcao_VRmhDq8F/workspace/src/archlib/test/test_shutdown_signals.py", line 41, in check_shutdown
+    self.assertEqual(0, process.returncode, 'Abnormal termination: ' + output)
+  File "/usr/lib/python2.7/unittest/case.py", line 513, in assertEqual
+    assertion_func(first, second, msg=msg)
+  File "/usr/lib/python2.7/unittest/case.py", line 506, in _baseAssertEqual
+    raise self.failureException(msg)
+</failure></testcase><system-out>&lt;![CDATA[
+
+]]&gt;</system-out><system-err>&lt;![CDATA[
+
+]]&gt;</system-err></testsuite>
+-------------------------------------------------
+archlib/rosunit-shutdown_signals.xml: 2 tests, 0 errors, 2 failures, 0 skipped
+Summary: 3 tests, 0 errors, 2 failures, 0 skipped

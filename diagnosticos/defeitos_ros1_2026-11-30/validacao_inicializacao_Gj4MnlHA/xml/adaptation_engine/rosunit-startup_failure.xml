@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuite errors="0" failures="2" name="unittest.suite.TestSuite" tests="4" time="53.808"><testcase classname="__main__.StartupFailure" name="test_controller_stops_without_data_access" time="10.6069" /><testcase classname="__main__.StartupFailure" name="test_controller_stops_without_engine" time="10.3796" /><testcase classname="__main__.StartupFailure" name="test_engine_stops_when_formula_remains_empty" time="10.7146"><failure type="AssertionError">Node crashed instead of shutting down
+  File "/usr/lib/python2.7/unittest/case.py", line 329, in run
+    testMethod()
+  File "/home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/src/sa-bsn/system_manager/adaptation_engine/test/test_startup_failure.py", line 51, in test_engine_stops_when_formula_remains_empty
+    lambda req: DataAccessRequestResponse(content=''))])
+  File "/home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/src/sa-bsn/system_manager/adaptation_engine/test/test_startup_failure.py", line 31, in check_exit
+    self.assertEqual(0, proc.returncode, 'Node crashed instead of shutting down')
+  File "/usr/lib/python2.7/unittest/case.py", line 513, in assertEqual
+    assertion_func(first, second, msg=msg)
+  File "/usr/lib/python2.7/unittest/case.py", line 506, in _baseAssertEqual
+    raise self.failureException(msg)
+</failure></testcase><testcase classname="__main__.StartupFailure" name="test_engine_stops_without_data_access" time="22.1072"><failure type="AssertionError">Node stayed alive after startup failure
+  File "/usr/lib/python2.7/unittest/case.py", line 329, in run
+    testMethod()
+  File "/home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/src/sa-bsn/system_manager/adaptation_engine/test/test_startup_failure.py", line 46, in test_engine_stops_without_data_access
+    self.check_exit('reli_engine', 'engine_no_data', 22.0)
+  File "/home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/src/sa-bsn/system_manager/adaptation_engine/test/test_startup_failure.py", line 30, in check_exit
+    self.assertIsNotNone(proc.poll(), 'Node stayed alive after startup failure')
+  File "/usr/lib/python2.7/unittest/case.py", line 961, in assertIsNotNone
+    self.fail(self._formatMessage(msg, standardMsg))
+  File "/usr/lib/python2.7/unittest/case.py", line 410, in fail
+    raise self.failureException(msg)
+</failure></testcase><system-out>&lt;![CDATA[
+
+]]&gt;</system-out><system-err>&lt;![CDATA[
+
+]]&gt;</system-err></testsuite>

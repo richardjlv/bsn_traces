@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuite errors="0" failures="0" name="unittest.suite.TestSuite" tests="1" time="0.210"><testcase classname="rostest.runner.RosTest" name="testengine_loop_shutdown" time="0.2102" /><system-out>&lt;![CDATA[
+[ROSTEST]setup[/home/bsn/validacao_engine_loop_TsGrXEag/workspace/src/sa-bsn/system_manager/adaptation_engine/test/engine_loop_shutdown.launch] run_id[dbb65390-ecbd-11f1-86b0-080027591fd7] starting
+&amp;#x001B;[1mstarted roslaunch server http://bsn-virtualbox:46809/&amp;#x001B;[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /rosdistro: melodic
+ * /rosversion: 1.14.13
+
+NODES
+
+[ROSTEST]setup[/home/bsn/validacao_engine_loop_TsGrXEag/workspace/src/sa-bsn/system_manager/adaptation_engine/test/engine_loop_shutdown.launch] run_id[dbb65390-ecbd-11f1-86b0-080027591fd7] done
+[ROSTEST]Running test [engine_loop_shutdown]
+&amp;#x001B;[1mROS_MASTER_URI=http://bsn-virtualbox:41205/&amp;#x001B;[0m
+&amp;#x001B;[1msetting /run_id to dbb65390-ecbd-11f1-86b0-080027591fd7&amp;#x001B;[0m
+[ROSTEST]running test engine_loop_shutdown
+&amp;#x001B;[1mprocess[engine_loop_shutdown-1]: started with pid [24209]&amp;#x001B;[0m
+[ROSTEST]test [engine_loop_shutdown] finished
+[ROSTEST]test [engine_loop_shutdown] results are in [/home/bsn/validacao_engine_loop_TsGrXEag/xml/adaptation_engine/rosunit-engine_loop_shutdown.xml]
+[ROSTEST]test [engine_loop_shutdown] results summary: 0 errors, 1 failures, 1 tests
+[ROSTEST][ROSTEST] test [engine_loop_shutdown] done
+[ROSTEST]tearDown[/home/bsn/validacao_engine_loop_TsGrXEag/workspace/src/sa-bsn/system_manager/adaptation_engine/test/engine_loop_shutdown.launch]
+shutting down processing monitor...
+... shutting down processing monitor complete
+[ROSTEST]rostest teardown /home/bsn/validacao_engine_loop_TsGrXEag/workspace/src/sa-bsn/system_manager/adaptation_engine/test/engine_loop_shutdown.launch complete
+
+]]&gt;</system-out><system-err>&lt;![CDATA[
+&amp;#x001B;[31m[engine_loop_shutdown-1] process has died [pid 24209, exit code 1, cmd /home/bsn/validacao_engine_loop_TsGrXEag/workspace/devel/lib/adaptation_engine/engine_loop_shutdown_test --gtest_output=xml:/home/bsn/validacao_engine_loop_TsGrXEag/xml/adaptation_engine/rosunit-engine_loop_shutdown.xml __name:=engine_loop_shutdown __log:=/home/bsn/validacao_engine_loop_TsGrXEag/roslogs/dbb65390-ecbd-11f1-86b0-080027591fd7/engine_loop_shutdown-1.log].
+log file: /home/bsn/validacao_engine_loop_TsGrXEag/roslogs/dbb65390-ecbd-11f1-86b0-080027591fd7/engine_loop_shutdown-1*.log&amp;#x001B;[0m
+
+]]&gt;</system-err></testsuite>

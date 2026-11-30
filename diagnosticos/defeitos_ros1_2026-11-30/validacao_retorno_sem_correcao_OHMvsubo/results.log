@@ -1,0 +1,43 @@
+Full test results for 'adaptation_engine/rostest-test_engine_parameter_return.xml'
+-------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<testsuite errors="0" failures="1" name="unittest.suite.TestSuite" tests="1" time="1.314"><testcase classname="rostest.runner.RosTest" name="testengine_parameter_return" time="1.3136"><failure type="AssertionError">test [engine_parameter_return] did not generate test results
+  File "/usr/lib/python2.7/unittest/case.py", line 329, in run
+    testMethod()
+  File "/opt/ros/melodic/lib/python2.7/dist-packages/rostest/runner.py", line 164, in fn
+    self.assert_(os.path.isfile(test_file), "test [%s] did not generate test results"%test_name)
+  File "/usr/lib/python2.7/unittest/case.py", line 422, in assertTrue
+    raise self.failureException(msg)
+</failure></testcase><system-out>&lt;![CDATA[
+[ROSTEST]setup[/home/bsn/validacao_retorno_sem_correcao_OHMvsubo/workspace/src/sa-bsn/system_manager/adaptation_engine/test/engine_parameter_return.launch] run_id[9938c76a-ecc1-11f1-86b0-080027591fd7] starting
+&amp;#x001B;[1mstarted roslaunch server http://bsn-virtualbox:36757/&amp;#x001B;[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /rosdistro: melodic
+ * /rosversion: 1.14.13
+
+NODES
+
+[ROSTEST]setup[/home/bsn/validacao_retorno_sem_correcao_OHMvsubo/workspace/src/sa-bsn/system_manager/adaptation_engine/test/engine_parameter_return.launch] run_id[9938c76a-ecc1-11f1-86b0-080027591fd7] done
+[ROSTEST]Running test [engine_parameter_return]
+&amp;#x001B;[1mROS_MASTER_URI=http://bsn-virtualbox:44701/&amp;#x001B;[0m
+&amp;#x001B;[1msetting /run_id to 9938c76a-ecc1-11f1-86b0-080027591fd7&amp;#x001B;[0m
+[ROSTEST]running test engine_parameter_return
+&amp;#x001B;[1mprocess[engine_parameter_return-1]: started with pid [8913]&amp;#x001B;[0m
+[ROSTEST]test [engine_parameter_return] finished
+[ROSTEST]tearDown[/home/bsn/validacao_retorno_sem_correcao_OHMvsubo/workspace/src/sa-bsn/system_manager/adaptation_engine/test/engine_parameter_return.launch]
+shutting down processing monitor...
+... shutting down processing monitor complete
+[ROSTEST]rostest teardown /home/bsn/validacao_retorno_sem_correcao_OHMvsubo/workspace/src/sa-bsn/system_manager/adaptation_engine/test/engine_parameter_return.launch complete
+
+]]&gt;</system-out><system-err>&lt;![CDATA[
+&amp;#x001B;[31m[engine_parameter_return-1] process has died [pid 8913, exit code 1, cmd /home/bsn/validacao_retorno_sem_correcao_OHMvsubo/workspace/devel/lib/adaptation_engine/engine_parameter_return_test --gtest_output=xml:/home/bsn/validacao_retorno_sem_correcao_OHMvsubo/xml/adaptation_engine/rosunit-engine_parameter_return.xml __name:=engine_parameter_return __log:=/home/bsn/validacao_retorno_sem_correcao_OHMvsubo/roslogs/9938c76a-ecc1-11f1-86b0-080027591fd7/engine_parameter_return-1.log].
+log file: /home/bsn/validacao_retorno_sem_correcao_OHMvsubo/roslogs/9938c76a-ecc1-11f1-86b0-080027591fd7/engine_parameter_return-1*.log&amp;#x001B;[0m
+
+]]&gt;</system-err></testsuite>
+-------------------------------------------------
+adaptation_engine/rostest-test_engine_parameter_return.xml: 1 tests, 0 errors, 1 failures, 0 skipped
+Summary: 175 tests, 0 errors, 1 failures, 0 skipped

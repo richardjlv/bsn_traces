@@ -1,0 +1,580 @@
+-- Using CATKIN_DEVEL_PREFIX: /home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/devel
+-- Using CMAKE_PREFIX_PATH: /home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/devel;/opt/ros/melodic
+-- This workspace overlays: /home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/devel;/opt/ros/melodic
+-- Found PythonInterp: /usr/bin/python2 (found suitable version "2.7.17", minimum required is "2") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python2
+-- Using Debian Python package layout
+-- Using empy: /usr/bin/empy
+-- Using CATKIN_ENABLE_TESTING: ON
+-- Call enable_testing()
+-- Using CATKIN_TEST_RESULTS_DIR: /home/bsn/validacao_margem_sem_correcao_zUREnPsg/xml
+-- Forcing gtest/gmock from source, though one was otherwise available.
+-- Found gtest sources under '/usr/src/googletest': gtests will be built
+-- Found gmock sources under '/usr/src/googletest': gmock will be built
+-- Found PythonInterp: /usr/bin/python2 (found version "2.7.17") 
+-- Using Python nosetests: /usr/bin/nosetests-2.7
+-- catkin 0.7.29
+-- BUILD_SHARED_LIBS is on
+-- BUILD_SHARED_LIBS is on
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- ~~  traversing 14 packages in topological order:
+-- ~~  - lepton
+-- ~~  - libbsn
+-- ~~  - messages
+-- ~~  - services
+-- ~~  - archlib
+-- ~~  - adaptation_engine
+-- ~~  - component
+-- ~~  - effector
+-- ~~  - injector
+-- ~~  - logging_infrastructure
+-- ~~  - patient
+-- ~~  - probe
+-- ~~  - repository
+-- ~~  - enactor
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- +++ processing catkin package: 'lepton'
+-- ==> add_subdirectory(lepton)
+-- +++ processing catkin package: 'libbsn'
+-- ==> add_subdirectory(libbsn)
+-- +++ processing catkin package: 'messages'
+-- ==> add_subdirectory(sa-bsn/messages)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- messages: 4 messages, 0 services
+-- +++ processing catkin package: 'services'
+-- ==> add_subdirectory(sa-bsn/services)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- services: 0 messages, 1 services
+-- +++ processing catkin package: 'archlib'
+-- ==> add_subdirectory(archlib)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- archlib: 8 messages, 3 services
+-- +++ processing catkin package: 'adaptation_engine'
+-- ==> add_subdirectory(sa-bsn/system_manager/adaptation_engine)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'component'
+-- ==> add_subdirectory(sa-bsn/target_system/components/component)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+CMake Warning (dev) at /opt/ros/melodic/share/catkin/cmake/catkin_libraries.cmake:130 (if):
+  Policy CMP0054 is not set: Only interpret if() arguments as variables or
+  keywords when unquoted.  Run "cmake --help-policy CMP0054" for policy
+  details.  Use the cmake_policy command to set the policy and suppress this
+  warning.
+
+  Quoted variables like "component" will no longer be dereferenced when the
+  policy is set to NEW.  Since the policy is not set the OLD behavior will be
+  used.
+Call Stack (most recent call first):
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:258 (catkin_replace_imported_library_targets)
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:102 (_catkin_package)
+  sa-bsn/target_system/components/component/CMakeLists.txt:10 (CATKIN_PACKAGE)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/melodic/share/catkin/cmake/catkin_libraries.cmake:79 (if):
+  Policy CMP0054 is not set: Only interpret if() arguments as variables or
+  keywords when unquoted.  Run "cmake --help-policy CMP0054" for policy
+  details.  Use the cmake_policy command to set the policy and suppress this
+  warning.
+
+  Quoted variables like "component" will no longer be dereferenced when the
+  policy is set to NEW.  Since the policy is not set the OLD behavior will be
+  used.
+Call Stack (most recent call first):
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:261 (catkin_pack_libraries_with_build_configuration)
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:102 (_catkin_package)
+  sa-bsn/target_system/components/component/CMakeLists.txt:10 (CATKIN_PACKAGE)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/melodic/share/catkin/cmake/list_append_deduplicate.cmake:10 (if):
+  Policy CMP0054 is not set: Only interpret if() arguments as variables or
+  keywords when unquoted.  Run "cmake --help-policy CMP0054" for policy
+  details.  Use the cmake_policy command to set the policy and suppress this
+  warning.
+
+  Quoted variables like "component" will no longer be dereferenced when the
+  policy is set to NEW.  Since the policy is not set the OLD behavior will be
+  used.
+Call Stack (most recent call first):
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:264 (list_append_deduplicate)
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:102 (_catkin_package)
+  sa-bsn/target_system/components/component/CMakeLists.txt:10 (CATKIN_PACKAGE)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:319 (if):
+  Policy CMP0054 is not set: Only interpret if() arguments as variables or
+  keywords when unquoted.  Run "cmake --help-policy CMP0054" for policy
+  details.  Use the cmake_policy command to set the policy and suppress this
+  warning.
+
+  Quoted variables like "component" will no longer be dereferenced when the
+  policy is set to NEW.  Since the policy is not set the OLD behavior will be
+  used.
+Call Stack (most recent call first):
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:102 (_catkin_package)
+  sa-bsn/target_system/components/component/CMakeLists.txt:10 (CATKIN_PACKAGE)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- +++ processing catkin package: 'effector'
+-- ==> add_subdirectory(sa-bsn/target_system/effectors/param_adapter)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'injector'
+-- ==> add_subdirectory(sa-bsn/simulation/injector)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'logging_infrastructure'
+-- ==> add_subdirectory(sa-bsn/logging_infrastructure/logger)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'patient'
+-- ==> add_subdirectory(sa-bsn/environment/patient)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'probe'
+-- ==> add_subdirectory(sa-bsn/target_system/probes/collector)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'repository'
+-- ==> add_subdirectory(sa-bsn/knowledge_repository/data_access)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'enactor'
+-- ==> add_subdirectory(sa-bsn/system_manager/enactor)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/build
+Scanning dependencies of target clean_test_results_enactor
+Removing test result files from '/home/bsn/validacao_margem_sem_correcao_zUREnPsg/xml/enactor'
+[  0%] Built target clean_test_results_enactor
+[  0%] Built target _services_generate_messages_check_deps_PatientData
+[  0%] Built target std_msgs_generate_messages_cpp
+[  1%] Built target services_generate_messages_cpp
+[  1%] Built target _messages_generate_messages_check_deps_CommandControl
+[  1%] Built target _messages_generate_messages_check_deps_SensorData
+[  1%] Built target _messages_generate_messages_check_deps_TargetSystemData
+[  1%] Built target _messages_generate_messages_check_deps_ReconfigurationCommand
+[  4%] Built target messages_generate_messages_cpp
+[  7%] Built target archlib
+Scanning dependencies of target gtest
+[  7%] Building CXX object gtest/googlemock/gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+[  9%] Linking CXX shared library libgtest.so
+[  9%] Built target gtest
+[ 14%] Built target lepton
+[ 28%] Built target libbsn
+[ 28%] Built target std_msgs_generate_messages_py
+[ 31%] Built target messages_generate_messages_py
+[ 31%] Built target std_msgs_generate_messages_nodejs
+[ 31%] Built target std_msgs_generate_messages_lisp
+[ 31%] Built target std_msgs_generate_messages_eus
+[ 34%] Built target messages_generate_messages_nodejs
+[ 37%] Built target messages_generate_messages_eus
+[ 40%] Built target messages_generate_messages_lisp
+Scanning dependencies of target rosgraph_msgs_generate_messages_py
+[ 40%] Built target rosgraph_msgs_generate_messages_py
+Scanning dependencies of target rosgraph_msgs_generate_messages_nodejs
+[ 40%] Built target rosgraph_msgs_generate_messages_nodejs
+Scanning dependencies of target rosgraph_msgs_generate_messages_lisp
+[ 40%] Built target rosgraph_msgs_generate_messages_lisp
+[ 40%] Built target _archlib_generate_messages_check_deps_EffectorRegister
+[ 40%] Built target _archlib_generate_messages_check_deps_Strategy
+[ 40%] Built target _archlib_generate_messages_check_deps_Status
+[ 40%] Built target _archlib_generate_messages_check_deps_DataAccessRequest
+[ 40%] Built target _archlib_generate_messages_check_deps_Uncertainty
+[ 40%] Built target _archlib_generate_messages_check_deps_AdaptationCommand
+[ 40%] Built target _archlib_generate_messages_check_deps_EnergyStatus
+[ 40%] Built target _archlib_generate_messages_check_deps_Event
+[ 40%] Built target _archlib_generate_messages_check_deps_Exception
+[ 40%] Built target _archlib_generate_messages_check_deps_EngineRequest
+[ 40%] Built target _archlib_generate_messages_check_deps_Persist
+[ 48%] Built target archlib_generate_messages_nodejs
+Scanning dependencies of target rosgraph_msgs_generate_messages_eus
+[ 48%] Built target rosgraph_msgs_generate_messages_eus
+Scanning dependencies of target roscpp_generate_messages_lisp
+[ 48%] Built target roscpp_generate_messages_lisp
+Scanning dependencies of target roscpp_generate_messages_eus
+[ 48%] Built target roscpp_generate_messages_eus
+Scanning dependencies of target roscpp_generate_messages_nodejs
+[ 48%] Built target roscpp_generate_messages_nodejs
+Scanning dependencies of target roscpp_generate_messages_py
+[ 48%] Built target roscpp_generate_messages_py
+Scanning dependencies of target roscpp_generate_messages_cpp
+[ 48%] Built target roscpp_generate_messages_cpp
+Scanning dependencies of target rosgraph_msgs_generate_messages_cpp
+[ 48%] Built target rosgraph_msgs_generate_messages_cpp
+[ 56%] Built target archlib_generate_messages_lisp
+[ 64%] Built target archlib_generate_messages_cpp
+[ 73%] Built target archlib_generate_messages_eus
+[ 82%] Built target archlib_generate_messages_py
+Scanning dependencies of target controller_margin_test
+[ 84%] Building CXX object sa-bsn/system_manager/enactor/CMakeFiles/controller_margin_test.dir/test/unit/controller_margin_test.cpp.o
+[ 84%] Building CXX object sa-bsn/system_manager/enactor/CMakeFiles/controller_margin_test.dir/src/Controller.cpp.o
+[ 84%] Building CXX object sa-bsn/system_manager/enactor/CMakeFiles/controller_margin_test.dir/src/Enactor.cpp.o
+[ 85%] Linking CXX executable /home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/devel/lib/enactor/controller_margin_test
+[ 85%] Built target controller_margin_test
+Scanning dependencies of target gtest_main
+[ 85%] Building CXX object gtest/googlemock/gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+[ 87%] Linking CXX shared library libgtest_main.so
+[ 87%] Built target gtest_main
+Scanning dependencies of target run_test
+[ 89%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/integration/IntegrationTest.cpp.o
+[ 89%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/main.cpp.o
+[ 90%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/configuration/ConfigurationTest.cpp.o
+[ 90%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/filters/FiltersTest.cpp.o
+[ 92%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/generator/DataGeneratorTest.cpp.o
+[ 92%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/goalmodel/ContextTest.cpp.o
+[ 93%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/goalmodel/GoalTest.cpp.o
+[ 93%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/goalmodel/GoalTreeTest.cpp.o
+[ 95%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/goalmodel/LeafTaskTest.cpp.o
+[ 95%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/goalmodel/NodeTest.cpp.o
+[ 95%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/goalmodel/PropertyTest.cpp.o
+[ 96%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/goalmodel/TaskTest.cpp.o
+[ 96%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/model/FormulaTest.cpp.o
+[ 98%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/processor/ProcessorTest.cpp.o
+[ 98%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/range/RangeTest.cpp.o
+[100%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/resource/ResourcesTest.cpp.o
+[100%] Linking CXX executable /home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/devel/lib/libbsn/run_test
+[100%] Built target run_test
+Scanning dependencies of target tests
+[100%] Built target tests
+Scanning dependencies of target _run_tests_enactor_rostest_test_unit_controller_margin_test.launch
+... logging to /home/bsn/validacao_margem_sem_correcao_zUREnPsg/roslogs/rostest-bsn-virtualbox-10247.log
+[ROSUNIT] Outputting test results to /home/bsn/validacao_margem_sem_correcao_zUREnPsg/xml/enactor/rostest-test_unit_controller_margin_test.xml
+[Testcase: testcontroller_margin] ... ok
+
+[ROSTEST]-----------------------------------------------------------------------
+
+[enactor.rosunit-controller_margin/test_component_in_tolerance_reports_a_negative_exception][FAILURE]
+/home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/src/sa-bsn/system_manager/enactor/test/unit/controller_margin_test.cpp:46
+      Expected: -1
+To be equal to: controller.evaluate(true, 100.0, 99.0)
+      Which is: 1
+--------------------------------------------------------------------------------
+
+
+[enactor.rosunit-controller_margin/test_component_in_tolerance_reports_a_negative_exception][FAILURE]
+/home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/src/sa-bsn/system_manager/enactor/test/unit/controller_margin_test.cpp:47
+      Expected: -1
+To be equal to: controller.evaluate(true, 100.0, 100.0)
+      Which is: 1
+--------------------------------------------------------------------------------
+
+
+[enactor.rosunit-controller_margin/test_component_in_tolerance_reports_a_negative_exception][FAILURE]
+/home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/src/sa-bsn/system_manager/enactor/test/unit/controller_margin_test.cpp:48
+      Expected: -1
+To be equal to: controller.evaluate(true, 100.0, 101.0)
+      Which is: 1
+--------------------------------------------------------------------------------
+
+
+[enactor.rosunit-controller_margin/test_component_in_tolerance_reports_a_negative_exception][FAILURE]
+/home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/src/sa-bsn/system_manager/enactor/test/unit/controller_margin_test.cpp:55
+      Expected: "/margin_sensor=-1"
+To be equal to: controller.feedback
+      Which is: "/margin_sensor=1"
+--------------------------------------------------------------------------------
+
+
+[enactor.rosunit-controller_margin/test_component_in_tolerance_reports_a_negative_exception][FAILURE]
+/home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/src/sa-bsn/system_manager/enactor/test/unit/controller_margin_test.cpp:56
+      Expected: 0u
+      Which is: 0
+To be equal to: controller.commands
+      Which is: 8
+--------------------------------------------------------------------------------
+
+[enactor.rosunit-controller_margin/ReliabilityWithinMarginDoesNotAdapt][FAILURE]
+/home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/src/sa-bsn/system_manager/enactor/test/unit/controller_margin_test.cpp:63
+      Expected: -1
+To be equal to: controller.evaluate(false, 1.0, 0.99)
+      Which is: 1
+--------------------------------------------------------------------------------
+
+
+[enactor.rosunit-controller_margin/ReliabilityWithinMarginDoesNotAdapt][FAILURE]
+/home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/src/sa-bsn/system_manager/enactor/test/unit/controller_margin_test.cpp:64
+      Expected: -1
+To be equal to: controller.evaluate(false, 1.0, 1.0)
+      Which is: 1
+--------------------------------------------------------------------------------
+
+
+[enactor.rosunit-controller_margin/ReliabilityWithinMarginDoesNotAdapt][FAILURE]
+/home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/src/sa-bsn/system_manager/enactor/test/unit/controller_margin_test.cpp:65
+      Expected: -1
+To be equal to: controller.evaluate(false, 1.0, 1.01)
+      Which is: 1
+--------------------------------------------------------------------------------
+
+[enactor.rosunit-controller_margin/BothPathsRespectBoundariesAndRejectOutsideErrors][FAILURE]
+/home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/src/sa-bsn/system_manager/enactor/test/unit/controller_margin_test.cpp:74
+      Expected: -1
+To be equal to: controller.evaluate(cost, 100.0, 102.0)
+      Which is: 1
+--------------------------------------------------------------------------------
+
+
+[enactor.rosunit-controller_margin/BothPathsRespectBoundariesAndRejectOutsideErrors][FAILURE]
+/home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/src/sa-bsn/system_manager/enactor/test/unit/controller_margin_test.cpp:74
+      Expected: -1
+To be equal to: controller.evaluate(cost, 100.0, 102.0)
+      Which is: 1
+--------------------------------------------------------------------------------
+
+
+SUMMARY
+[1;31m * RESULT: FAIL[0m
+ * TESTS: 3
+ * ERRORS: 0
+[1;31m * FAILURES: 3[0m
+
+rostest log file is in /home/bsn/validacao_margem_sem_correcao_zUREnPsg/roslogs/rostest-bsn-virtualbox-10247.log
+-- run_tests.py: execute commands
+  /usr/bin/python2 /opt/ros/melodic/share/rostest/cmake/../../../bin/rostest --pkgdir=/home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/src/sa-bsn/system_manager/enactor --package=enactor --results-filename test_unit_controller_margin_test.xml --results-base-dir "/home/bsn/validacao_margem_sem_correcao_zUREnPsg/xml" /home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/src/sa-bsn/system_manager/enactor/test/unit/controller_margin_test.launch 
+-- run_tests.py: verify result "/home/bsn/validacao_margem_sem_correcao_zUREnPsg/xml/enactor/rostest-test_unit_controller_margin_test.xml"
+[100%] Built target _run_tests_enactor_rostest_test_unit_controller_margin_test.launch
+Scanning dependencies of target _run_tests_enactor_rostest
+[100%] Built target _run_tests_enactor_rostest
+Scanning dependencies of target _run_tests_enactor
+[100%] Built target _run_tests_enactor
+Scanning dependencies of target clean_test_results_libbsn
+Removing test result files from '/home/bsn/validacao_margem_sem_correcao_zUREnPsg/xml/libbsn'
+[100%] Built target clean_test_results_libbsn
+Scanning dependencies of target _run_tests_libbsn_gtest_run_test
+[==========] Running 87 tests from 14 test cases.
+[----------] Global test environment set-up.
+[----------] 11 tests from ConfigurationTest
+[ RUN      ] ConfigurationTest.Constructor
+[       OK ] ConfigurationTest.Constructor (0 ms)
+[ RUN      ] ConfigurationTest.UnknowValue
+[       OK ] ConfigurationTest.UnknowValue (0 ms)
+[ RUN      ] ConfigurationTest.GetDisplacementNormal
+[       OK ] ConfigurationTest.GetDisplacementNormal (0 ms)
+[ RUN      ] ConfigurationTest.GetDisplacementInverse
+[       OK ] ConfigurationTest.GetDisplacementInverse (0 ms)
+[ RUN      ] ConfigurationTest.GetDisplacementMedium
+[       OK ] ConfigurationTest.GetDisplacementMedium (0 ms)
+[ RUN      ] ConfigurationTest.GetDisplacementInvalidArgument
+[       OK ] ConfigurationTest.GetDisplacementInvalidArgument (0 ms)
+[ RUN      ] ConfigurationTest.Low
+[       OK ] ConfigurationTest.Low (0 ms)
+[ RUN      ] ConfigurationTest.Medium0
+[       OK ] ConfigurationTest.Medium0 (0 ms)
+[ RUN      ] ConfigurationTest.Medium1
+[       OK ] ConfigurationTest.Medium1 (0 ms)
+[ RUN      ] ConfigurationTest.High0
+[       OK ] ConfigurationTest.High0 (0 ms)
+[ RUN      ] ConfigurationTest.High1
+[       OK ] ConfigurationTest.High1 (0 ms)
+[----------] 11 tests from ConfigurationTest (0 ms total)
+
+[----------] 5 tests from FiltersTest
+[ RUN      ] FiltersTest.InitialAverage
+[       OK ] FiltersTest.InitialAverage (0 ms)
+[ RUN      ] FiltersTest.AverageWithOneValue
+[       OK ] FiltersTest.AverageWithOneValue (0 ms)
+[ RUN      ] FiltersTest.AverageWithFiveValues
+[       OK ] FiltersTest.AverageWithFiveValues (0 ms)
+[ RUN      ] FiltersTest.AverageWithLessValues
+[       OK ] FiltersTest.AverageWithLessValues (0 ms)
+[ RUN      ] FiltersTest.AverageWithMoreValues
+[       OK ] FiltersTest.AverageWithMoreValues (0 ms)
+[----------] 5 tests from FiltersTest (0 ms total)
+
+[----------] 5 tests from DataGeneratorTest
+[ RUN      ] DataGeneratorTest.GetValue
+[       OK ] DataGeneratorTest.GetValue (0 ms)
+[ RUN      ] DataGeneratorTest.GetValueWithWrongCurrentState
+[       OK ] DataGeneratorTest.GetValueWithWrongCurrentState (0 ms)
+[ RUN      ] DataGeneratorTest.GetValueWithOutOfBoundsState
+[       OK ] DataGeneratorTest.GetValueWithOutOfBoundsState (0 ms)
+[ RUN      ] DataGeneratorTest.NextState
+[       OK ] DataGeneratorTest.NextState (0 ms)
+[ RUN      ] DataGeneratorTest.NextButSameState
+[       OK ] DataGeneratorTest.NextButSameState (0 ms)
+[----------] 5 tests from DataGeneratorTest (0 ms total)
+
+[----------] 1 test from ContextTest
+[ RUN      ] ContextTest.SimpleConstruct
+[       OK ] ContextTest.SimpleConstruct (0 ms)
+[----------] 1 test from ContextTest (0 ms total)
+
+[----------] 6 tests from GoalTest
+[ RUN      ] GoalTest.SimpleConstruct
+[       OK ] GoalTest.SimpleConstruct (0 ms)
+[ RUN      ] GoalTest.AddChild
+[       OK ] GoalTest.AddChild (0 ms)
+[ RUN      ] GoalTest.RemoveChild
+[       OK ] GoalTest.RemoveChild (0 ms)
+[ RUN      ] GoalTest.RemoveChildNotFound
+[       OK ] GoalTest.RemoveChildNotFound (0 ms)
+[ RUN      ] GoalTest.GetChild
+[       OK ] GoalTest.GetChild (0 ms)
+[ RUN      ] GoalTest.GetChildNotFound
+[       OK ] GoalTest.GetChildNotFound (0 ms)
+[----------] 6 tests from GoalTest (0 ms total)
+
+[----------] 12 tests from GoalTreeTest
+[ RUN      ] GoalTreeTest.SimpleConstruct
+[       OK ] GoalTreeTest.SimpleConstruct (0 ms)
+[ RUN      ] GoalTreeTest.AddRootGoal
+[       OK ] GoalTreeTest.AddRootGoal (0 ms)
+[ RUN      ] GoalTreeTest.DoNotAllowMoreThanOneRootGoal
+[       OK ] GoalTreeTest.DoNotAllowMoreThanOneRootGoal (0 ms)
+[ RUN      ] GoalTreeTest.GetSpecificNode
+[       OK ] GoalTreeTest.GetSpecificNode (0 ms)
+[ RUN      ] GoalTreeTest.GetTreeSize
+[       OK ] GoalTreeTest.GetTreeSize (0 ms)
+[ RUN      ] GoalTreeTest.AddGoalWOneChild
+[       OK ] GoalTreeTest.AddGoalWOneChild (0 ms)
+[ RUN      ] GoalTreeTest.AddGoalWChildren
+[       OK ] GoalTreeTest.AddGoalWChildren (0 ms)
+[ RUN      ] GoalTreeTest.AddGoalWMoreChildren
+[       OK ] GoalTreeTest.AddGoalWMoreChildren (0 ms)
+[ RUN      ] GoalTreeTest.AddTaskWParent
+[       OK ] GoalTreeTest.AddTaskWParent (0 ms)
+[ RUN      ] GoalTreeTest.AddGoalAsTaskChild
+[       OK ] GoalTreeTest.AddGoalAsTaskChild (0 ms)
+[ RUN      ] GoalTreeTest.AddTaskWChildren
+[       OK ] GoalTreeTest.AddTaskWChildren (1 ms)
+[ RUN      ] GoalTreeTest.GetLeafTasks
+[       OK ] GoalTreeTest.GetLeafTasks (0 ms)
+[----------] 12 tests from GoalTreeTest (1 ms total)
+
+[----------] 3 tests from LeafTaskTest
+[ RUN      ] LeafTaskTest.SimpleConstruct
+[       OK ] LeafTaskTest.SimpleConstruct (0 ms)
+[ RUN      ] LeafTaskTest.SimpleConstructNoContext
+[       OK ] LeafTaskTest.SimpleConstructNoContext (0 ms)
+[ RUN      ] LeafTaskTest.PreventAddChild
+[       OK ] LeafTaskTest.PreventAddChild (0 ms)
+[----------] 3 tests from LeafTaskTest (0 ms total)
+
+[----------] 8 tests from NodeTest
+[ RUN      ] NodeTest.SimpleConstruct
+[       OK ] NodeTest.SimpleConstruct (0 ms)
+[ RUN      ] NodeTest.AddChild
+[       OK ] NodeTest.AddChild (0 ms)
+[ RUN      ] NodeTest.RemoveChild
+[       OK ] NodeTest.RemoveChild (0 ms)
+[ RUN      ] NodeTest.RemoveChildNotFound
+[       OK ] NodeTest.RemoveChildNotFound (0 ms)
+[ RUN      ] NodeTest.GetChild
+[       OK ] NodeTest.GetChild (0 ms)
+[ RUN      ] NodeTest.GetChildNotFound
+[       OK ] NodeTest.GetChildNotFound (0 ms)
+[ RUN      ] NodeTest.AddChildWChild
+[       OK ] NodeTest.AddChildWChild (0 ms)
+[ RUN      ] NodeTest.AddChildWChildrenWChild
+[       OK ] NodeTest.AddChildWChildrenWChild (0 ms)
+[----------] 8 tests from NodeTest (0 ms total)
+
+[----------] 1 test from PropertyTest
+[ RUN      ] PropertyTest.SimpleConstruct
+[       OK ] PropertyTest.SimpleConstruct (0 ms)
+[----------] 1 test from PropertyTest (0 ms total)
+
+[----------] 7 tests from TaskTest
+[ RUN      ] TaskTest.SimpleConstruct
+[       OK ] TaskTest.SimpleConstruct (0 ms)
+[ RUN      ] TaskTest.AddChild
+[       OK ] TaskTest.AddChild (0 ms)
+[ RUN      ] TaskTest.AddGoalAsChild
+[       OK ] TaskTest.AddGoalAsChild (0 ms)
+[ RUN      ] TaskTest.RemoveChild
+[       OK ] TaskTest.RemoveChild (0 ms)
+[ RUN      ] TaskTest.RemoveChildNotFound
+[       OK ] TaskTest.RemoveChildNotFound (0 ms)
+[ RUN      ] TaskTest.GetChild
+[       OK ] TaskTest.GetChild (0 ms)
+[ RUN      ] TaskTest.GetChildNotFound
+[       OK ] TaskTest.GetChildNotFound (0 ms)
+[----------] 7 tests from TaskTest (0 ms total)
+
+[----------] 8 tests from FormulaTest
+[ RUN      ] FormulaTest.SimpleConstruct
+[       OK ] FormulaTest.SimpleConstruct (0 ms)
+[ RUN      ] FormulaTest.ConstructWithTermsAndValues
+[       OK ] FormulaTest.ConstructWithTermsAndValues (0 ms)
+[ RUN      ] FormulaTest.InvalidFormulaConstruction
+[       OK ] FormulaTest.InvalidFormulaConstruction (0 ms)
+[ RUN      ] FormulaTest.SetAndGetTermsValueMap
+[       OK ] FormulaTest.SetAndGetTermsValueMap (0 ms)
+[ RUN      ] FormulaTest.EvaluateForOneTermFormula
+[       OK ] FormulaTest.EvaluateForOneTermFormula (1 ms)
+[ RUN      ] FormulaTest.EvaluateNonExistentTerm
+[       OK ] FormulaTest.EvaluateNonExistentTerm (0 ms)
+[ RUN      ] FormulaTest.EvaluateForTwoTermFormula
+[       OK ] FormulaTest.EvaluateForTwoTermFormula (0 ms)
+[ RUN      ] FormulaTest.GetTerms
+[       OK ] FormulaTest.GetTerms (0 ms)
+[----------] 8 tests from FormulaTest (1 ms total)
+
+[----------] 10 tests from ProcessorTest
+[ RUN      ] ProcessorTest.GetThermometerId
+[       OK ] ProcessorTest.GetThermometerId (0 ms)
+[ RUN      ] ProcessorTest.GetECGId
+[       OK ] ProcessorTest.GetECGId (0 ms)
+[ RUN      ] ProcessorTest.GetOxiemeterId
+[       OK ] ProcessorTest.GetOxiemeterId (0 ms)
+[ RUN      ] ProcessorTest.GetBPMSId
+[       OK ] ProcessorTest.GetBPMSId (0 ms)
+[ RUN      ] ProcessorTest.GetBPMDId
+[       OK ] ProcessorTest.GetBPMDId (0 ms)
+[ RUN      ] ProcessorTest.GetGlucosemeterId
+[       OK ] ProcessorTest.GetGlucosemeterId (0 ms)
+[ RUN      ] ProcessorTest.GetUnknownId
+[       OK ] ProcessorTest.GetUnknownId (0 ms)
+[ RUN      ] ProcessorTest.GetValue
+[       OK ] ProcessorTest.GetValue (0 ms)
+[ RUN      ] ProcessorTest.FuseEmptyDataVector
+[       OK ] ProcessorTest.FuseEmptyDataVector (0 ms)
+[ RUN      ] ProcessorTest.FuseThreeValues
+[       OK ] ProcessorTest.FuseThreeValues (0 ms)
+[----------] 10 tests from ProcessorTest (0 ms total)
+
+[----------] 5 tests from RangeTest
+[ RUN      ] RangeTest.TestConstructor
+[       OK ] RangeTest.TestConstructor (0 ms)
+[ RUN      ] RangeTest.IllegalConstruction
+[       OK ] RangeTest.IllegalConstruction (0 ms)
+[ RUN      ] RangeTest.InRange
+[       OK ] RangeTest.InRange (0 ms)
+[ RUN      ] RangeTest.OutRange
+[       OK ] RangeTest.OutRange (0 ms)
+[ RUN      ] RangeTest.Convert
+[       OK ] RangeTest.Convert (0 ms)
+[----------] 5 tests from RangeTest (0 ms total)
+
+[----------] 5 tests from ResourcesTest
+[ RUN      ] ResourcesTest.BasicConstruct
+[       OK ] ResourcesTest.BasicConstruct (0 ms)
+[ RUN      ] ResourcesTest.Construct
+[       OK ] ResourcesTest.Construct (0 ms)
+[ RUN      ] ResourcesTest.InvalidArgumentConstruct
+[       OK ] ResourcesTest.InvalidArgumentConstruct (0 ms)
+[ RUN      ] ResourcesTest.ResourceConsume
+[       OK ] ResourcesTest.ResourceConsume (0 ms)
+[ RUN      ] ResourcesTest.ResourceGeneration
+[       OK ] ResourcesTest.ResourceGeneration (0 ms)
+[----------] 5 tests from ResourcesTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 87 tests from 14 test cases ran. (2 ms total)
+[  PASSED  ] 87 tests.
+-- run_tests.py: execute commands
+  /home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/devel/lib/libbsn/run_test --gtest_output=xml:/home/bsn/validacao_margem_sem_correcao_zUREnPsg/xml/libbsn/gtest-run_test.xml
+-- run_tests.py: verify result "/home/bsn/validacao_margem_sem_correcao_zUREnPsg/xml/libbsn/gtest-run_test.xml"
+[100%] Built target _run_tests_libbsn_gtest_run_test
+Scanning dependencies of target _run_tests_libbsn_gtest
+[100%] Built target _run_tests_libbsn_gtest
+Scanning dependencies of target _run_tests_libbsn
+[100%] Built target _run_tests_libbsn
+Scanning dependencies of target run_tests
+[100%] Built target run_tests
+Base path: /home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace
+Source space: /home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/src
+Build space: /home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/build
+Devel space: /home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/devel
+Install space: /home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/install
+####
+#### Running command: "cmake /home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/src -DCATKIN_DEVEL_PREFIX=/home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/devel -DCMAKE_INSTALL_PREFIX=/home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/install -G Unix Makefiles" in "/home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/build"
+####
+####
+#### Running command: "make run_tests -j1 -l1" in "/home/bsn/validacao_margem_sem_correcao_zUREnPsg/workspace/build"
+####

@@ -1,0 +1,42 @@
+... logging to /home/bsn/validacao_sinais_sem_correcao_VRmhDq8F/roslogs/rostest-bsn-virtualbox-11177.log
+[ROSUNIT] Outputting test results to /home/bsn/validacao_sinais_sem_correcao_VRmhDq8F/xml/archlib/rostest-test_shutdown_signals.xml
+[Testcase: testshutdown_signals] ... ok
+
+[ROSTEST]-----------------------------------------------------------------------
+
+[archlib.rosunit-shutdown_signals/test_sigint_runs_teardown_and_exits_normally][FAILURE]
+Abnormal termination: 
+  File "/usr/lib/python2.7/unittest/case.py", line 329, in run
+    testMethod()
+  File "/home/bsn/validacao_sinais_sem_correcao_VRmhDq8F/workspace/src/archlib/test/test_shutdown_signals.py", line 54, in test_sigint_runs_teardown_and_exits_normally
+    self.check_shutdown(signal.SIGINT)
+  File "/home/bsn/validacao_sinais_sem_correcao_VRmhDq8F/workspace/src/archlib/test/test_shutdown_signals.py", line 41, in check_shutdown
+    self.assertEqual(0, process.returncode, 'Abnormal termination: ' + output)
+  File "/usr/lib/python2.7/unittest/case.py", line 513, in assertEqual
+    assertion_func(first, second, msg=msg)
+  File "/usr/lib/python2.7/unittest/case.py", line 506, in _baseAssertEqual
+    raise self.failureException(msg)
+--------------------------------------------------------------------------------
+
+[archlib.rosunit-shutdown_signals/test_sigterm_runs_teardown_and_exits_normally][FAILURE]
+Abnormal termination: 
+  File "/usr/lib/python2.7/unittest/case.py", line 329, in run
+    testMethod()
+  File "/home/bsn/validacao_sinais_sem_correcao_VRmhDq8F/workspace/src/archlib/test/test_shutdown_signals.py", line 57, in test_sigterm_runs_teardown_and_exits_normally
+    self.check_shutdown(signal.SIGTERM)
+  File "/home/bsn/validacao_sinais_sem_correcao_VRmhDq8F/workspace/src/archlib/test/test_shutdown_signals.py", line 41, in check_shutdown
+    self.assertEqual(0, process.returncode, 'Abnormal termination: ' + output)
+  File "/usr/lib/python2.7/unittest/case.py", line 513, in assertEqual
+    assertion_func(first, second, msg=msg)
+  File "/usr/lib/python2.7/unittest/case.py", line 506, in _baseAssertEqual
+    raise self.failureException(msg)
+--------------------------------------------------------------------------------
+
+
+SUMMARY
+[1;31m * RESULT: FAIL[0m
+ * TESTS: 2
+ * ERRORS: 0
+[1;31m * FAILURES: 2[0m
+
+rostest log file is in /home/bsn/validacao_sinais_sem_correcao_VRmhDq8F/roslogs/rostest-bsn-virtualbox-11177.log

@@ -1,0 +1,490 @@
+-- Using CATKIN_DEVEL_PREFIX: /home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/devel
+-- Using CMAKE_PREFIX_PATH: /home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/devel;/opt/ros/melodic
+-- This workspace overlays: /home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/devel;/opt/ros/melodic
+-- Found PythonInterp: /usr/bin/python2 (found suitable version "2.7.17", minimum required is "2") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python2
+-- Using Debian Python package layout
+-- Using empy: /usr/bin/empy
+-- Using CATKIN_ENABLE_TESTING: ON
+-- Call enable_testing()
+-- Using CATKIN_TEST_RESULTS_DIR: /home/bsn/validacao_inicializacao_Gj4MnlHA/xml
+-- Forcing gtest/gmock from source, though one was otherwise available.
+-- Found gtest sources under '/usr/src/googletest': gtests will be built
+-- Found gmock sources under '/usr/src/googletest': gmock will be built
+-- Found PythonInterp: /usr/bin/python2 (found version "2.7.17") 
+-- Using Python nosetests: /usr/bin/nosetests-2.7
+-- catkin 0.7.29
+-- BUILD_SHARED_LIBS is on
+-- BUILD_SHARED_LIBS is on
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- ~~  traversing 14 packages in topological order:
+-- ~~  - lepton
+-- ~~  - libbsn
+-- ~~  - messages
+-- ~~  - services
+-- ~~  - archlib
+-- ~~  - component
+-- ~~  - effector
+-- ~~  - enactor
+-- ~~  - injector
+-- ~~  - logging_infrastructure
+-- ~~  - patient
+-- ~~  - probe
+-- ~~  - repository
+-- ~~  - adaptation_engine
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- +++ processing catkin package: 'lepton'
+-- ==> add_subdirectory(lepton)
+-- +++ processing catkin package: 'libbsn'
+-- ==> add_subdirectory(libbsn)
+-- +++ processing catkin package: 'messages'
+-- ==> add_subdirectory(sa-bsn/messages)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- messages: 4 messages, 0 services
+-- +++ processing catkin package: 'services'
+-- ==> add_subdirectory(sa-bsn/services)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- services: 0 messages, 1 services
+-- +++ processing catkin package: 'archlib'
+-- ==> add_subdirectory(archlib)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- archlib: 8 messages, 3 services
+-- +++ processing catkin package: 'component'
+-- ==> add_subdirectory(sa-bsn/target_system/components/component)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+CMake Warning (dev) at /opt/ros/melodic/share/catkin/cmake/catkin_libraries.cmake:130 (if):
+  Policy CMP0054 is not set: Only interpret if() arguments as variables or
+  keywords when unquoted.  Run "cmake --help-policy CMP0054" for policy
+  details.  Use the cmake_policy command to set the policy and suppress this
+  warning.
+
+  Quoted variables like "component" will no longer be dereferenced when the
+  policy is set to NEW.  Since the policy is not set the OLD behavior will be
+  used.
+Call Stack (most recent call first):
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:258 (catkin_replace_imported_library_targets)
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:102 (_catkin_package)
+  sa-bsn/target_system/components/component/CMakeLists.txt:10 (CATKIN_PACKAGE)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/melodic/share/catkin/cmake/catkin_libraries.cmake:79 (if):
+  Policy CMP0054 is not set: Only interpret if() arguments as variables or
+  keywords when unquoted.  Run "cmake --help-policy CMP0054" for policy
+  details.  Use the cmake_policy command to set the policy and suppress this
+  warning.
+
+  Quoted variables like "component" will no longer be dereferenced when the
+  policy is set to NEW.  Since the policy is not set the OLD behavior will be
+  used.
+Call Stack (most recent call first):
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:261 (catkin_pack_libraries_with_build_configuration)
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:102 (_catkin_package)
+  sa-bsn/target_system/components/component/CMakeLists.txt:10 (CATKIN_PACKAGE)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/melodic/share/catkin/cmake/list_append_deduplicate.cmake:10 (if):
+  Policy CMP0054 is not set: Only interpret if() arguments as variables or
+  keywords when unquoted.  Run "cmake --help-policy CMP0054" for policy
+  details.  Use the cmake_policy command to set the policy and suppress this
+  warning.
+
+  Quoted variables like "component" will no longer be dereferenced when the
+  policy is set to NEW.  Since the policy is not set the OLD behavior will be
+  used.
+Call Stack (most recent call first):
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:264 (list_append_deduplicate)
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:102 (_catkin_package)
+  sa-bsn/target_system/components/component/CMakeLists.txt:10 (CATKIN_PACKAGE)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:319 (if):
+  Policy CMP0054 is not set: Only interpret if() arguments as variables or
+  keywords when unquoted.  Run "cmake --help-policy CMP0054" for policy
+  details.  Use the cmake_policy command to set the policy and suppress this
+  warning.
+
+  Quoted variables like "component" will no longer be dereferenced when the
+  policy is set to NEW.  Since the policy is not set the OLD behavior will be
+  used.
+Call Stack (most recent call first):
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:102 (_catkin_package)
+  sa-bsn/target_system/components/component/CMakeLists.txt:10 (CATKIN_PACKAGE)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- +++ processing catkin package: 'effector'
+-- ==> add_subdirectory(sa-bsn/target_system/effectors/param_adapter)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'enactor'
+-- ==> add_subdirectory(sa-bsn/system_manager/enactor)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'injector'
+-- ==> add_subdirectory(sa-bsn/simulation/injector)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'logging_infrastructure'
+-- ==> add_subdirectory(sa-bsn/logging_infrastructure/logger)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'patient'
+-- ==> add_subdirectory(sa-bsn/environment/patient)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'probe'
+-- ==> add_subdirectory(sa-bsn/target_system/probes/collector)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'repository'
+-- ==> add_subdirectory(sa-bsn/knowledge_repository/data_access)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'adaptation_engine'
+-- ==> add_subdirectory(sa-bsn/system_manager/adaptation_engine)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/build
+Scanning dependencies of target clean_test_results_adaptation_engine
+Removing test result files from '/home/bsn/validacao_inicializacao_Gj4MnlHA/xml/adaptation_engine'
+[  0%] Built target clean_test_results_adaptation_engine
+[ 18%] Built target lepton
+[ 54%] Built target libbsn
+Scanning dependencies of target gtest
+[ 59%] Building CXX object gtest/googlemock/gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+[ 59%] Linking CXX shared library libgtest.so
+[ 59%] Built target gtest
+Scanning dependencies of target gtest_main
+[ 63%] Building CXX object gtest/googlemock/gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+[ 63%] Linking CXX shared library libgtest_main.so
+[ 63%] Built target gtest_main
+Scanning dependencies of target run_test
+[ 68%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/integration/IntegrationTest.cpp.o
+[ 68%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/main.cpp.o
+[ 72%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/configuration/ConfigurationTest.cpp.o
+[ 72%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/filters/FiltersTest.cpp.o
+[ 77%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/generator/DataGeneratorTest.cpp.o
+[ 77%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/goalmodel/ContextTest.cpp.o
+[ 77%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/goalmodel/GoalTest.cpp.o
+[ 81%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/goalmodel/GoalTreeTest.cpp.o
+[ 81%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/goalmodel/LeafTaskTest.cpp.o
+[ 86%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/goalmodel/NodeTest.cpp.o
+[ 86%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/goalmodel/PropertyTest.cpp.o
+[ 90%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/goalmodel/TaskTest.cpp.o
+[ 90%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/model/FormulaTest.cpp.o
+[ 95%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/processor/ProcessorTest.cpp.o
+[ 95%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/range/RangeTest.cpp.o
+[100%] Building CXX object libbsn/CMakeFiles/run_test.dir/test/unit/resource/ResourcesTest.cpp.o
+[100%] Linking CXX executable /home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/devel/lib/libbsn/run_test
+[100%] Built target run_test
+Scanning dependencies of target tests
+[100%] Built target tests
+Scanning dependencies of target _run_tests_adaptation_engine_rostest_test_startup_failure.launch
+[31m[FATAL] [1796063708.014203239]: Timeout waiting for Data Access service (DataAccessRequest)![0m
+[31m[FATAL] [1796063718.422310571]: Timeout waiting for Strategy Manager service (EngineRequest)![0m
+[33m[ WARN] [1796063718.790816948]: Engine waiting for DataAccessRequest service to become available...[0m
+[31m[ERROR] [1796063718.792627257]: ERROR: Empty formula string received.[0m
+[31m[ERROR] [1796063719.796421639]: ERROR: Empty formula string received.[0m
+[31m[ERROR] [1796063720.810347635]: ERROR: Empty formula string received.[0m
+[31m[ERROR] [1796063721.812102379]: ERROR: Empty formula string received.[0m
+[31m[ERROR] [1796063722.813577440]: ERROR: Empty formula string received.[0m
+[31m[ERROR] [1796063723.815694301]: ERROR: Empty formula string received.[0m
+[31m[ERROR] [1796063724.818501452]: ERROR: Empty formula string received.[0m
+[31m[ERROR] [1796063725.822192942]: ERROR: Empty formula string received.[0m
+[31m[ERROR] [1796063726.824094600]: ERROR: Empty formula string received.[0m
+[31m[ERROR] [1796063727.830139939]: ERROR: Empty formula string received.[0m
+[31m[ERROR] [1796063728.831762189]: ERROR: Empty formula string received.[0m
+[31m[FATAL] [1796063728.831785238]: Engine could not fetch formula after multiple attempts. Aborting.[0m
+[33m[ WARN] [1796063729.499919171]: Engine waiting for DataAccessRequest service to become available...[0m
+[31m[FATAL] [1796063744.515662740]: Timeout waiting for Data Access service in Engine![0m
+... logging to /home/bsn/validacao_inicializacao_Gj4MnlHA/roslogs/rostest-bsn-virtualbox-25843.log
+[ROSUNIT] Outputting test results to /home/bsn/validacao_inicializacao_Gj4MnlHA/xml/adaptation_engine/rostest-test_startup_failure.xml
+[Testcase: teststartup_failure] ... ok
+
+[ROSTEST]-----------------------------------------------------------------------
+
+[adaptation_engine.rosunit-startup_failure/test_controller_stops_without_data_access][passed]
+[adaptation_engine.rosunit-startup_failure/test_controller_stops_without_engine][passed]
+[adaptation_engine.rosunit-startup_failure/test_engine_stops_when_formula_remains_empty][FAILURE]
+Node crashed instead of shutting down
+  File "/usr/lib/python2.7/unittest/case.py", line 329, in run
+    testMethod()
+  File "/home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/src/sa-bsn/system_manager/adaptation_engine/test/test_startup_failure.py", line 51, in test_engine_stops_when_formula_remains_empty
+    lambda req: DataAccessRequestResponse(content=''))])
+  File "/home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/src/sa-bsn/system_manager/adaptation_engine/test/test_startup_failure.py", line 31, in check_exit
+    self.assertEqual(0, proc.returncode, 'Node crashed instead of shutting down')
+  File "/usr/lib/python2.7/unittest/case.py", line 513, in assertEqual
+    assertion_func(first, second, msg=msg)
+  File "/usr/lib/python2.7/unittest/case.py", line 506, in _baseAssertEqual
+    raise self.failureException(msg)
+--------------------------------------------------------------------------------
+
+[adaptation_engine.rosunit-startup_failure/test_engine_stops_without_data_access][FAILURE]
+Node stayed alive after startup failure
+  File "/usr/lib/python2.7/unittest/case.py", line 329, in run
+    testMethod()
+  File "/home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/src/sa-bsn/system_manager/adaptation_engine/test/test_startup_failure.py", line 46, in test_engine_stops_without_data_access
+    self.check_exit('reli_engine', 'engine_no_data', 22.0)
+  File "/home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/src/sa-bsn/system_manager/adaptation_engine/test/test_startup_failure.py", line 30, in check_exit
+    self.assertIsNotNone(proc.poll(), 'Node stayed alive after startup failure')
+  File "/usr/lib/python2.7/unittest/case.py", line 961, in assertIsNotNone
+    self.fail(self._formatMessage(msg, standardMsg))
+  File "/usr/lib/python2.7/unittest/case.py", line 410, in fail
+    raise self.failureException(msg)
+--------------------------------------------------------------------------------
+
+
+SUMMARY
+[1;31m * RESULT: FAIL[0m
+ * TESTS: 4
+ * ERRORS: 0
+[1;31m * FAILURES: 2[0m
+
+rostest log file is in /home/bsn/validacao_inicializacao_Gj4MnlHA/roslogs/rostest-bsn-virtualbox-25843.log
+-- run_tests.py: execute commands
+  /usr/bin/python2 /opt/ros/melodic/share/rostest/cmake/../../../bin/rostest --pkgdir=/home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/src/sa-bsn/system_manager/adaptation_engine --package=adaptation_engine --results-filename test_startup_failure.xml --results-base-dir "/home/bsn/validacao_inicializacao_Gj4MnlHA/xml" /home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/src/sa-bsn/system_manager/adaptation_engine/test/startup_failure.launch 
+-- run_tests.py: verify result "/home/bsn/validacao_inicializacao_Gj4MnlHA/xml/adaptation_engine/rostest-test_startup_failure.xml"
+[100%] Built target _run_tests_adaptation_engine_rostest_test_startup_failure.launch
+Scanning dependencies of target _run_tests_adaptation_engine_rostest
+[100%] Built target _run_tests_adaptation_engine_rostest
+Scanning dependencies of target _run_tests_adaptation_engine
+[100%] Built target _run_tests_adaptation_engine
+Scanning dependencies of target clean_test_results_libbsn
+Removing test result files from '/home/bsn/validacao_inicializacao_Gj4MnlHA/xml/libbsn'
+[100%] Built target clean_test_results_libbsn
+Scanning dependencies of target _run_tests_libbsn_gtest_run_test
+[==========] Running 87 tests from 14 test cases.
+[----------] Global test environment set-up.
+[----------] 11 tests from ConfigurationTest
+[ RUN      ] ConfigurationTest.Constructor
+[       OK ] ConfigurationTest.Constructor (0 ms)
+[ RUN      ] ConfigurationTest.UnknowValue
+[       OK ] ConfigurationTest.UnknowValue (0 ms)
+[ RUN      ] ConfigurationTest.GetDisplacementNormal
+[       OK ] ConfigurationTest.GetDisplacementNormal (0 ms)
+[ RUN      ] ConfigurationTest.GetDisplacementInverse
+[       OK ] ConfigurationTest.GetDisplacementInverse (0 ms)
+[ RUN      ] ConfigurationTest.GetDisplacementMedium
+[       OK ] ConfigurationTest.GetDisplacementMedium (0 ms)
+[ RUN      ] ConfigurationTest.GetDisplacementInvalidArgument
+[       OK ] ConfigurationTest.GetDisplacementInvalidArgument (0 ms)
+[ RUN      ] ConfigurationTest.Low
+[       OK ] ConfigurationTest.Low (0 ms)
+[ RUN      ] ConfigurationTest.Medium0
+[       OK ] ConfigurationTest.Medium0 (0 ms)
+[ RUN      ] ConfigurationTest.Medium1
+[       OK ] ConfigurationTest.Medium1 (0 ms)
+[ RUN      ] ConfigurationTest.High0
+[       OK ] ConfigurationTest.High0 (0 ms)
+[ RUN      ] ConfigurationTest.High1
+[       OK ] ConfigurationTest.High1 (0 ms)
+[----------] 11 tests from ConfigurationTest (1 ms total)
+
+[----------] 5 tests from FiltersTest
+[ RUN      ] FiltersTest.InitialAverage
+[       OK ] FiltersTest.InitialAverage (0 ms)
+[ RUN      ] FiltersTest.AverageWithOneValue
+[       OK ] FiltersTest.AverageWithOneValue (0 ms)
+[ RUN      ] FiltersTest.AverageWithFiveValues
+[       OK ] FiltersTest.AverageWithFiveValues (0 ms)
+[ RUN      ] FiltersTest.AverageWithLessValues
+[       OK ] FiltersTest.AverageWithLessValues (0 ms)
+[ RUN      ] FiltersTest.AverageWithMoreValues
+[       OK ] FiltersTest.AverageWithMoreValues (0 ms)
+[----------] 5 tests from FiltersTest (0 ms total)
+
+[----------] 5 tests from DataGeneratorTest
+[ RUN      ] DataGeneratorTest.GetValue
+[       OK ] DataGeneratorTest.GetValue (0 ms)
+[ RUN      ] DataGeneratorTest.GetValueWithWrongCurrentState
+[       OK ] DataGeneratorTest.GetValueWithWrongCurrentState (0 ms)
+[ RUN      ] DataGeneratorTest.GetValueWithOutOfBoundsState
+[       OK ] DataGeneratorTest.GetValueWithOutOfBoundsState (0 ms)
+[ RUN      ] DataGeneratorTest.NextState
+[       OK ] DataGeneratorTest.NextState (0 ms)
+[ RUN      ] DataGeneratorTest.NextButSameState
+[       OK ] DataGeneratorTest.NextButSameState (0 ms)
+[----------] 5 tests from DataGeneratorTest (0 ms total)
+
+[----------] 1 test from ContextTest
+[ RUN      ] ContextTest.SimpleConstruct
+[       OK ] ContextTest.SimpleConstruct (0 ms)
+[----------] 1 test from ContextTest (0 ms total)
+
+[----------] 6 tests from GoalTest
+[ RUN      ] GoalTest.SimpleConstruct
+[       OK ] GoalTest.SimpleConstruct (0 ms)
+[ RUN      ] GoalTest.AddChild
+[       OK ] GoalTest.AddChild (0 ms)
+[ RUN      ] GoalTest.RemoveChild
+[       OK ] GoalTest.RemoveChild (0 ms)
+[ RUN      ] GoalTest.RemoveChildNotFound
+[       OK ] GoalTest.RemoveChildNotFound (0 ms)
+[ RUN      ] GoalTest.GetChild
+[       OK ] GoalTest.GetChild (0 ms)
+[ RUN      ] GoalTest.GetChildNotFound
+[       OK ] GoalTest.GetChildNotFound (0 ms)
+[----------] 6 tests from GoalTest (0 ms total)
+
+[----------] 12 tests from GoalTreeTest
+[ RUN      ] GoalTreeTest.SimpleConstruct
+[       OK ] GoalTreeTest.SimpleConstruct (0 ms)
+[ RUN      ] GoalTreeTest.AddRootGoal
+[       OK ] GoalTreeTest.AddRootGoal (0 ms)
+[ RUN      ] GoalTreeTest.DoNotAllowMoreThanOneRootGoal
+[       OK ] GoalTreeTest.DoNotAllowMoreThanOneRootGoal (0 ms)
+[ RUN      ] GoalTreeTest.GetSpecificNode
+[       OK ] GoalTreeTest.GetSpecificNode (0 ms)
+[ RUN      ] GoalTreeTest.GetTreeSize
+[       OK ] GoalTreeTest.GetTreeSize (0 ms)
+[ RUN      ] GoalTreeTest.AddGoalWOneChild
+[       OK ] GoalTreeTest.AddGoalWOneChild (0 ms)
+[ RUN      ] GoalTreeTest.AddGoalWChildren
+[       OK ] GoalTreeTest.AddGoalWChildren (0 ms)
+[ RUN      ] GoalTreeTest.AddGoalWMoreChildren
+[       OK ] GoalTreeTest.AddGoalWMoreChildren (0 ms)
+[ RUN      ] GoalTreeTest.AddTaskWParent
+[       OK ] GoalTreeTest.AddTaskWParent (0 ms)
+[ RUN      ] GoalTreeTest.AddGoalAsTaskChild
+[       OK ] GoalTreeTest.AddGoalAsTaskChild (0 ms)
+[ RUN      ] GoalTreeTest.AddTaskWChildren
+[       OK ] GoalTreeTest.AddTaskWChildren (0 ms)
+[ RUN      ] GoalTreeTest.GetLeafTasks
+[       OK ] GoalTreeTest.GetLeafTasks (0 ms)
+[----------] 12 tests from GoalTreeTest (0 ms total)
+
+[----------] 3 tests from LeafTaskTest
+[ RUN      ] LeafTaskTest.SimpleConstruct
+[       OK ] LeafTaskTest.SimpleConstruct (0 ms)
+[ RUN      ] LeafTaskTest.SimpleConstructNoContext
+[       OK ] LeafTaskTest.SimpleConstructNoContext (0 ms)
+[ RUN      ] LeafTaskTest.PreventAddChild
+[       OK ] LeafTaskTest.PreventAddChild (0 ms)
+[----------] 3 tests from LeafTaskTest (1 ms total)
+
+[----------] 8 tests from NodeTest
+[ RUN      ] NodeTest.SimpleConstruct
+[       OK ] NodeTest.SimpleConstruct (0 ms)
+[ RUN      ] NodeTest.AddChild
+[       OK ] NodeTest.AddChild (0 ms)
+[ RUN      ] NodeTest.RemoveChild
+[       OK ] NodeTest.RemoveChild (0 ms)
+[ RUN      ] NodeTest.RemoveChildNotFound
+[       OK ] NodeTest.RemoveChildNotFound (0 ms)
+[ RUN      ] NodeTest.GetChild
+[       OK ] NodeTest.GetChild (0 ms)
+[ RUN      ] NodeTest.GetChildNotFound
+[       OK ] NodeTest.GetChildNotFound (0 ms)
+[ RUN      ] NodeTest.AddChildWChild
+[       OK ] NodeTest.AddChildWChild (0 ms)
+[ RUN      ] NodeTest.AddChildWChildrenWChild
+[       OK ] NodeTest.AddChildWChildrenWChild (0 ms)
+[----------] 8 tests from NodeTest (0 ms total)
+
+[----------] 1 test from PropertyTest
+[ RUN      ] PropertyTest.SimpleConstruct
+[       OK ] PropertyTest.SimpleConstruct (0 ms)
+[----------] 1 test from PropertyTest (0 ms total)
+
+[----------] 7 tests from TaskTest
+[ RUN      ] TaskTest.SimpleConstruct
+[       OK ] TaskTest.SimpleConstruct (0 ms)
+[ RUN      ] TaskTest.AddChild
+[       OK ] TaskTest.AddChild (0 ms)
+[ RUN      ] TaskTest.AddGoalAsChild
+[       OK ] TaskTest.AddGoalAsChild (0 ms)
+[ RUN      ] TaskTest.RemoveChild
+[       OK ] TaskTest.RemoveChild (0 ms)
+[ RUN      ] TaskTest.RemoveChildNotFound
+[       OK ] TaskTest.RemoveChildNotFound (0 ms)
+[ RUN      ] TaskTest.GetChild
+[       OK ] TaskTest.GetChild (0 ms)
+[ RUN      ] TaskTest.GetChildNotFound
+[       OK ] TaskTest.GetChildNotFound (0 ms)
+[----------] 7 tests from TaskTest (0 ms total)
+
+[----------] 8 tests from FormulaTest
+[ RUN      ] FormulaTest.SimpleConstruct
+[       OK ] FormulaTest.SimpleConstruct (0 ms)
+[ RUN      ] FormulaTest.ConstructWithTermsAndValues
+[       OK ] FormulaTest.ConstructWithTermsAndValues (0 ms)
+[ RUN      ] FormulaTest.InvalidFormulaConstruction
+[       OK ] FormulaTest.InvalidFormulaConstruction (0 ms)
+[ RUN      ] FormulaTest.SetAndGetTermsValueMap
+[       OK ] FormulaTest.SetAndGetTermsValueMap (0 ms)
+[ RUN      ] FormulaTest.EvaluateForOneTermFormula
+[       OK ] FormulaTest.EvaluateForOneTermFormula (0 ms)
+[ RUN      ] FormulaTest.EvaluateNonExistentTerm
+[       OK ] FormulaTest.EvaluateNonExistentTerm (0 ms)
+[ RUN      ] FormulaTest.EvaluateForTwoTermFormula
+[       OK ] FormulaTest.EvaluateForTwoTermFormula (1 ms)
+[ RUN      ] FormulaTest.GetTerms
+[       OK ] FormulaTest.GetTerms (0 ms)
+[----------] 8 tests from FormulaTest (1 ms total)
+
+[----------] 10 tests from ProcessorTest
+[ RUN      ] ProcessorTest.GetThermometerId
+[       OK ] ProcessorTest.GetThermometerId (0 ms)
+[ RUN      ] ProcessorTest.GetECGId
+[       OK ] ProcessorTest.GetECGId (0 ms)
+[ RUN      ] ProcessorTest.GetOxiemeterId
+[       OK ] ProcessorTest.GetOxiemeterId (0 ms)
+[ RUN      ] ProcessorTest.GetBPMSId
+[       OK ] ProcessorTest.GetBPMSId (0 ms)
+[ RUN      ] ProcessorTest.GetBPMDId
+[       OK ] ProcessorTest.GetBPMDId (0 ms)
+[ RUN      ] ProcessorTest.GetGlucosemeterId
+[       OK ] ProcessorTest.GetGlucosemeterId (0 ms)
+[ RUN      ] ProcessorTest.GetUnknownId
+[       OK ] ProcessorTest.GetUnknownId (0 ms)
+[ RUN      ] ProcessorTest.GetValue
+[       OK ] ProcessorTest.GetValue (0 ms)
+[ RUN      ] ProcessorTest.FuseEmptyDataVector
+[       OK ] ProcessorTest.FuseEmptyDataVector (0 ms)
+[ RUN      ] ProcessorTest.FuseThreeValues
+[       OK ] ProcessorTest.FuseThreeValues (0 ms)
+[----------] 10 tests from ProcessorTest (0 ms total)
+
+[----------] 5 tests from RangeTest
+[ RUN      ] RangeTest.TestConstructor
+[       OK ] RangeTest.TestConstructor (0 ms)
+[ RUN      ] RangeTest.IllegalConstruction
+[       OK ] RangeTest.IllegalConstruction (0 ms)
+[ RUN      ] RangeTest.InRange
+[       OK ] RangeTest.InRange (0 ms)
+[ RUN      ] RangeTest.OutRange
+[       OK ] RangeTest.OutRange (0 ms)
+[ RUN      ] RangeTest.Convert
+[       OK ] RangeTest.Convert (0 ms)
+[----------] 5 tests from RangeTest (0 ms total)
+
+[----------] 5 tests from ResourcesTest
+[ RUN      ] ResourcesTest.BasicConstruct
+[       OK ] ResourcesTest.BasicConstruct (0 ms)
+[ RUN      ] ResourcesTest.Construct
+[       OK ] ResourcesTest.Construct (0 ms)
+[ RUN      ] ResourcesTest.InvalidArgumentConstruct
+[       OK ] ResourcesTest.InvalidArgumentConstruct (0 ms)
+[ RUN      ] ResourcesTest.ResourceConsume
+[       OK ] ResourcesTest.ResourceConsume (0 ms)
+[ RUN      ] ResourcesTest.ResourceGeneration
+[       OK ] ResourcesTest.ResourceGeneration (0 ms)
+[----------] 5 tests from ResourcesTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 87 tests from 14 test cases ran. (3 ms total)
+[  PASSED  ] 87 tests.
+-- run_tests.py: execute commands
+  /home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/devel/lib/libbsn/run_test --gtest_output=xml:/home/bsn/validacao_inicializacao_Gj4MnlHA/xml/libbsn/gtest-run_test.xml
+-- run_tests.py: verify result "/home/bsn/validacao_inicializacao_Gj4MnlHA/xml/libbsn/gtest-run_test.xml"
+[100%] Built target _run_tests_libbsn_gtest_run_test
+Scanning dependencies of target _run_tests_libbsn_gtest
+[100%] Built target _run_tests_libbsn_gtest
+Scanning dependencies of target _run_tests_libbsn
+[100%] Built target _run_tests_libbsn
+Scanning dependencies of target run_tests
+[100%] Built target run_tests
+Base path: /home/bsn/validacao_inicializacao_Gj4MnlHA/workspace
+Source space: /home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/src
+Build space: /home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/build
+Devel space: /home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/devel
+Install space: /home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/install
+####
+#### Running command: "cmake /home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/src -DCATKIN_DEVEL_PREFIX=/home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/devel -DCMAKE_INSTALL_PREFIX=/home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/install -G Unix Makefiles" in "/home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/build"
+####
+####
+#### Running command: "make run_tests -j1 -l1" in "/home/bsn/validacao_inicializacao_Gj4MnlHA/workspace/build"
+####

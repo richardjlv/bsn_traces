@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuite errors="0" failures="0" name="unittest.suite.TestSuite" tests="1" time="73.426"><testcase classname="rostest.runner.RosTest" name="teststartup_failure" time="73.4259" /><system-out>&lt;![CDATA[
+[ROSTEST]setup[/home/bsn/validacao_inicializacao_XSKdQ9l7/workspace/src/sa-bsn/system_manager/adaptation_engine/test/startup_failure.launch] run_id[be8c4c30-ecee-11f1-86b0-080027591fd7] starting
+&amp;#x001B;[1mstarted roslaunch server http://bsn-virtualbox:33505/&amp;#x001B;[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /rosdistro: melodic
+ * /rosversion: 1.14.13
+
+NODES
+
+[ROSTEST]setup[/home/bsn/validacao_inicializacao_XSKdQ9l7/workspace/src/sa-bsn/system_manager/adaptation_engine/test/startup_failure.launch] run_id[be8c4c30-ecee-11f1-86b0-080027591fd7] done
+[ROSTEST]Running test [startup_failure]
+&amp;#x001B;[1mROS_MASTER_URI=http://bsn-virtualbox:37459/&amp;#x001B;[0m
+&amp;#x001B;[1msetting /run_id to be8c4c30-ecee-11f1-86b0-080027591fd7&amp;#x001B;[0m
+[ROSTEST]running test startup_failure
+&amp;#x001B;[1mprocess[startup_failure-1]: started with pid [31926]&amp;#x001B;[0m
+&amp;#x001B;[1m[startup_failure-1] process has finished cleanly
+log file: /home/bsn/validacao_inicializacao_XSKdQ9l7/roslogs/be8c4c30-ecee-11f1-86b0-080027591fd7/startup_failure-1*.log&amp;#x001B;[0m
+[ROSTEST]test [startup_failure] finished
+[ROSTEST]test [startup_failure] results are in [/home/bsn/validacao_inicializacao_XSKdQ9l7/xml/adaptation_engine/rosunit-startup_failure.xml]
+[ROSTEST]test [startup_failure] results summary: 0 errors, 0 failures, 6 tests
+[ROSTEST][ROSTEST] test [startup_failure] done
+[ROSTEST]tearDown[/home/bsn/validacao_inicializacao_XSKdQ9l7/workspace/src/sa-bsn/system_manager/adaptation_engine/test/startup_failure.launch]
+shutting down processing monitor...
+... shutting down processing monitor complete
+[ROSTEST]rostest teardown /home/bsn/validacao_inicializacao_XSKdQ9l7/workspace/src/sa-bsn/system_manager/adaptation_engine/test/startup_failure.launch complete
+
+]]&gt;</system-out><system-err>&lt;![CDATA[
+
+]]&gt;</system-err></testsuite>

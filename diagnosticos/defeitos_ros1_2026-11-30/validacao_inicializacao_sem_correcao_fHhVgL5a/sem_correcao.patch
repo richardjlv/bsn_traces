@@ -1,0 +1,123 @@
+diff --git a/src/sa-bsn/system_manager/adaptation_engine/src/CostEngine.cpp b/src/sa-bsn/system_manager/adaptation_engine/src/CostEngine.cpp
+index 81655ae..014133e 100644
+--- a/src/sa-bsn/system_manager/adaptation_engine/src/CostEngine.cpp
++++ b/src/sa-bsn/system_manager/adaptation_engine/src/CostEngine.cpp
+@@ -19,7 +19,6 @@ CostEngine::~CostEngine() {}
+ 
+ void CostEngine::setUp() {
+     Engine::setUp();
+-    if (!ros::ok()) return;
+     ros::NodeHandle handle;
+     handle.getParam("setpoint", setpoint);
+ 	handle.getParam("offset", offset);
+diff --git a/src/sa-bsn/system_manager/adaptation_engine/src/Engine.cpp b/src/sa-bsn/system_manager/adaptation_engine/src/Engine.cpp
+index f22d73d..c66d96f 100644
+--- a/src/sa-bsn/system_manager/adaptation_engine/src/Engine.cpp
++++ b/src/sa-bsn/system_manager/adaptation_engine/src/Engine.cpp
+@@ -10,49 +10,21 @@ Engine::~Engine() {}
+ void Engine::setUp() {
+     ros::NodeHandle handle;
+     handle.getParam("qos_attribute", qos_attribute);
+-    handle.getParam("info_quant", info_quant);
+-    handle.getParam("monitor_freq", monitor_freq);
+-    handle.getParam("actuation_freq", actuation_freq);
++	handle.getParam("info_quant", info_quant);
++	handle.getParam("monitor_freq", monitor_freq);
++	handle.getParam("actuation_freq", actuation_freq);
+ 
+     rosComponentDescriptor.setFreq(monitor_freq);
+ 
+-    // Antes da alteração, se o Engine iniciasse frações de segundo mais rápido que o DataAccess, 
+-    // a chamada de serviço falhava, a formula_str retornava vazia, 
+-    // e o Engine entrava em um estado inválido ou crashava.
+-    
+-    // --- CORREÇÃO: Aguarda de forma segura o Data Access subir ---
+-    ROS_WARN("Engine waiting for DataAccessRequest service to become available...");
+-    if (!ros::service::waitForService("DataAccessRequest", ros::Duration(15.0))) {
+-        ROS_FATAL("Timeout waiting for Data Access service in Engine!");
+-        ros::shutdown();
+-        return;
+-    }
+-
+     std::string formula_str = "";
+-    // Tenta buscar a fórmula. Se falhar na primeira, tenta mais algumas vezes dando spin
+-    int retry_count = 0;
+-    while (ros::ok()) {
++    do{
+         formula_str = fetch_formula(qos_attribute);
+-        if (formula_str != "") {
+-            break;
+-        }
+-        
+-        retry_count++;
+-        if (retry_count > 10) {
+-            ROS_FATAL("Engine could not fetch formula after multiple attempts. Aborting.");
+-            ros::shutdown();
+-            return;
+-        }
+-        
+-        ros::spinOnce();
+-        ros::Duration(1.0).sleep();
+-    }
++        ros::Duration(1.0).sleep() ;
++    } while(formula_str=="");
+     
+-    if (!ros::ok()) return;
+     setUp_formula(formula_str);
+ 
+     enactor_server = handle.advertiseService("EngineRequest", &Engine::sendAdaptationParameter, this);
+-    ROS_WARN("EngineRequest service advertised successfully!");
+ }
+ 
+ void Engine::tearDown() {}
+diff --git a/src/sa-bsn/system_manager/adaptation_engine/src/ReliabilityEngine.cpp b/src/sa-bsn/system_manager/adaptation_engine/src/ReliabilityEngine.cpp
+index 78b74ce..10b5734 100644
+--- a/src/sa-bsn/system_manager/adaptation_engine/src/ReliabilityEngine.cpp
++++ b/src/sa-bsn/system_manager/adaptation_engine/src/ReliabilityEngine.cpp
+@@ -19,7 +19,6 @@ ReliabilityEngine::~ReliabilityEngine() {}
+ 
+ void ReliabilityEngine::setUp() {
+     Engine::setUp();
+-    if (!ros::ok()) return;
+     ros::NodeHandle handle;
+     handle.getParam("setpoint", setpoint);
+ 	handle.getParam("offset", offset);
+diff --git a/src/sa-bsn/system_manager/enactor/src/Controller.cpp b/src/sa-bsn/system_manager/enactor/src/Controller.cpp
+index 1eea61f..75de76e 100644
+--- a/src/sa-bsn/system_manager/enactor/src/Controller.cpp
++++ b/src/sa-bsn/system_manager/enactor/src/Controller.cpp
+@@ -10,31 +10,14 @@ void Controller::setUp() {
+     ros::NodeHandle nh;
+ 
+     adapt = nh.advertise<archlib::AdaptationCommand>("log_adapt", 10);
+-    
++
+     except = nh.advertise<archlib::Exception>("exception", 10);
+ 
+     double freq;
+-    nh.getParam("frequency", freq);
++	nh.getParam("frequency", freq);
+     nh.getParam("kp", KP);
+     nh.getParam("adaptation_parameter", adaptation_parameter);
+-    rosComponentDescriptor.setFreq(freq);
+-
+-    // --- CORREÇÃO: Aguarda os serviços críticos estarem online antes de continuar ---
+-    ROS_INFO("Waiting for critical services to become available...");
+-    
+-    // Aguarda o serviço do Strategy Manager (EngineRequest) por até 10 segundos
+-    if (!ros::service::waitForService("EngineRequest", ros::Duration(10.0))) {
+-        ROS_FATAL("Timeout waiting for Strategy Manager service (EngineRequest)!");
+-        ros::shutdown();
+-        return;
+-    }
+-
+-    // Aguarda o serviço do Data Access por até 10 segundos
+-    if (!ros::service::waitForService("DataAccessRequest", ros::Duration(10.0))) {
+-        ROS_FATAL("Timeout waiting for Data Access service (DataAccessRequest)!");
+-        ros::shutdown();
+-        return;
+-    }
++	rosComponentDescriptor.setFreq(freq);
+ 
+     receiveAdaptationParameter();
+ }

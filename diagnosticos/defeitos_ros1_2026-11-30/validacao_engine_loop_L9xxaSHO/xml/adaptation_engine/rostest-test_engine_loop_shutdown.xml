@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuite errors="0" failures="0" name="unittest.suite.TestSuite" tests="1" time="0.530"><testcase classname="rostest.runner.RosTest" name="testengine_loop_shutdown" time="0.5298" /><system-out>&lt;![CDATA[
+[ROSTEST]setup[/home/bsn/validacao_engine_loop_TsGrXEag/workspace/src/sa-bsn/system_manager/adaptation_engine/test/engine_loop_shutdown.launch] run_id[4152de94-ecbe-11f1-86b0-080027591fd7] starting
+&amp;#x001B;[1mstarted roslaunch server http://bsn-virtualbox:40475/&amp;#x001B;[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /rosdistro: melodic
+ * /rosversion: 1.14.13
+
+NODES
+
+[ROSTEST]setup[/home/bsn/validacao_engine_loop_TsGrXEag/workspace/src/sa-bsn/system_manager/adaptation_engine/test/engine_loop_shutdown.launch] run_id[4152de94-ecbe-11f1-86b0-080027591fd7] done
+[ROSTEST]Running test [engine_loop_shutdown]
+&amp;#x001B;[1mROS_MASTER_URI=http://bsn-virtualbox:35239/&amp;#x001B;[0m
+&amp;#x001B;[1msetting /run_id to 4152de94-ecbe-11f1-86b0-080027591fd7&amp;#x001B;[0m
+[ROSTEST]running test engine_loop_shutdown
+&amp;#x001B;[1mprocess[engine_loop_shutdown-1]: started with pid [26305]&amp;#x001B;[0m
+&amp;#x001B;[1m[engine_loop_shutdown-1] process has finished cleanly
+log file: /home/bsn/validacao_engine_loop_L9xxaSHO/roslogs/4152de94-ecbe-11f1-86b0-080027591fd7/engine_loop_shutdown-1*.log&amp;#x001B;[0m
+[ROSTEST]test [engine_loop_shutdown] finished
+[ROSTEST]test [engine_loop_shutdown] results are in [/home/bsn/validacao_engine_loop_L9xxaSHO/xml/adaptation_engine/rosunit-engine_loop_shutdown.xml]
+[ROSTEST]test [engine_loop_shutdown] results summary: 0 errors, 0 failures, 1 tests
+[ROSTEST][ROSTEST] test [engine_loop_shutdown] done
+[ROSTEST]tearDown[/home/bsn/validacao_engine_loop_TsGrXEag/workspace/src/sa-bsn/system_manager/adaptation_engine/test/engine_loop_shutdown.launch]
+shutting down processing monitor...
+... shutting down processing monitor complete
+[ROSTEST]rostest teardown /home/bsn/validacao_engine_loop_TsGrXEag/workspace/src/sa-bsn/system_manager/adaptation_engine/test/engine_loop_shutdown.launch complete
+
+]]&gt;</system-out><system-err>&lt;![CDATA[
+
+]]&gt;</system-err></testsuite>

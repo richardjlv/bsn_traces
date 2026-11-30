@@ -1,0 +1,13 @@
+diff --git a/src/sa-bsn/system_manager/adaptation_engine/src/ReliabilityEngine.cpp b/src/sa-bsn/system_manager/adaptation_engine/src/ReliabilityEngine.cpp
+index 9af96b2..10b5734 100644
+--- a/src/sa-bsn/system_manager/adaptation_engine/src/ReliabilityEngine.cpp
++++ b/src/sa-bsn/system_manager/adaptation_engine/src/ReliabilityEngine.cpp
+@@ -13,7 +13,7 @@ struct comp{
+     }
+ };
+ 
+-ReliabilityEngine::ReliabilityEngine(int  &argc, char **argv, std::string name): Engine(argc, argv, name), setpoint(), offset(), gain(), tolerance(0.02), cycles(0), prefix("R_"), enact() {}
++ReliabilityEngine::ReliabilityEngine(int  &argc, char **argv, std::string name): Engine(argc, argv, name), setpoint(), offset(), gain(), tolerance(0.02), prefix("R_"), enact() {}
+ 
+ ReliabilityEngine::~ReliabilityEngine() {}
+ 

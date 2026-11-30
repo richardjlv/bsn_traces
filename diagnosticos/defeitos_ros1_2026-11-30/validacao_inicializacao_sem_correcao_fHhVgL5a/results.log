@@ -1,0 +1,77 @@
+Full test results for 'adaptation_engine/rosunit-startup_failure.xml'
+-------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<testsuite errors="0" failures="6" name="unittest.suite.TestSuite" tests="6" time="118.529"><testcase classname="__main__.StartupFailure" name="test_controller_stops_without_data_access" time="17.0589"><failure type="AssertionError">Node stayed alive after startup failure
+  File "/usr/lib/python2.7/unittest/case.py", line 329, in run
+    testMethod()
+  File "/home/bsn/validacao_inicializacao_sem_correcao_fHhVgL5a/workspace/src/sa-bsn/system_manager/adaptation_engine/test/test_startup_failure.py", line 70, in test_controller_stops_without_data_access
+    lambda req: EngineRequestResponse(content='reliability'))])
+  File "/home/bsn/validacao_inicializacao_sem_correcao_fHhVgL5a/workspace/src/sa-bsn/system_manager/adaptation_engine/test/test_startup_failure.py", line 31, in check_exit
+    self.assertIsNotNone(proc.poll(), 'Node stayed alive after startup failure')
+  File "/usr/lib/python2.7/unittest/case.py", line 961, in assertIsNotNone
+    self.fail(self._formatMessage(msg, standardMsg))
+  File "/usr/lib/python2.7/unittest/case.py", line 410, in fail
+    raise self.failureException(msg)
+</failure></testcase><testcase classname="__main__.StartupFailure" name="test_controller_stops_without_engine" time="17.1188"><failure type="AssertionError">Node stayed alive after startup failure
+  File "/usr/lib/python2.7/unittest/case.py", line 329, in run
+    testMethod()
+  File "/home/bsn/validacao_inicializacao_sem_correcao_fHhVgL5a/workspace/src/sa-bsn/system_manager/adaptation_engine/test/test_startup_failure.py", line 65, in test_controller_stops_without_engine
+    self.check_exit('enactor', 'controller_no_engine', 17.0)
+  File "/home/bsn/validacao_inicializacao_sem_correcao_fHhVgL5a/workspace/src/sa-bsn/system_manager/adaptation_engine/test/test_startup_failure.py", line 31, in check_exit
+    self.assertIsNotNone(proc.poll(), 'Node stayed alive after startup failure')
+  File "/usr/lib/python2.7/unittest/case.py", line 961, in assertIsNotNone
+    self.fail(self._formatMessage(msg, standardMsg))
+  File "/usr/lib/python2.7/unittest/case.py", line 410, in fail
+    raise self.failureException(msg)
+</failure></testcase><testcase classname="__main__.StartupFailure" name="test_cost_engine_stops_when_formula_remains_empty" time="20.0914"><failure type="AssertionError">Node stayed alive after startup failure
+  File "/usr/lib/python2.7/unittest/case.py", line 329, in run
+    testMethod()
+  File "/home/bsn/validacao_inicializacao_sem_correcao_fHhVgL5a/workspace/src/sa-bsn/system_manager/adaptation_engine/test/test_startup_failure.py", line 62, in test_cost_engine_stops_when_formula_remains_empty
+    lambda req: DataAccessRequestResponse(content=''))])
+  File "/home/bsn/validacao_inicializacao_sem_correcao_fHhVgL5a/workspace/src/sa-bsn/system_manager/adaptation_engine/test/test_startup_failure.py", line 31, in check_exit
+    self.assertIsNotNone(proc.poll(), 'Node stayed alive after startup failure')
+  File "/usr/lib/python2.7/unittest/case.py", line 961, in assertIsNotNone
+    self.fail(self._formatMessage(msg, standardMsg))
+  File "/usr/lib/python2.7/unittest/case.py", line 410, in fail
+    raise self.failureException(msg)
+</failure></testcase><testcase classname="__main__.StartupFailure" name="test_cost_engine_stops_without_data_access" time="22.0917"><failure type="AssertionError">Node stayed alive after startup failure
+  File "/usr/lib/python2.7/unittest/case.py", line 329, in run
+    testMethod()
+  File "/home/bsn/validacao_inicializacao_sem_correcao_fHhVgL5a/workspace/src/sa-bsn/system_manager/adaptation_engine/test/test_startup_failure.py", line 57, in test_cost_engine_stops_without_data_access
+    self.check_exit('cost_engine', 'cost_engine_no_data', 22.0)
+  File "/home/bsn/validacao_inicializacao_sem_correcao_fHhVgL5a/workspace/src/sa-bsn/system_manager/adaptation_engine/test/test_startup_failure.py", line 31, in check_exit
+    self.assertIsNotNone(proc.poll(), 'Node stayed alive after startup failure')
+  File "/usr/lib/python2.7/unittest/case.py", line 961, in assertIsNotNone
+    self.fail(self._formatMessage(msg, standardMsg))
+  File "/usr/lib/python2.7/unittest/case.py", line 410, in fail
+    raise self.failureException(msg)
+</failure></testcase><testcase classname="__main__.StartupFailure" name="test_engine_stops_when_formula_remains_empty" time="20.0655"><failure type="AssertionError">Node stayed alive after startup failure
+  File "/usr/lib/python2.7/unittest/case.py", line 329, in run
+    testMethod()
+  File "/home/bsn/validacao_inicializacao_sem_correcao_fHhVgL5a/workspace/src/sa-bsn/system_manager/adaptation_engine/test/test_startup_failure.py", line 54, in test_engine_stops_when_formula_remains_empty
+    lambda req: DataAccessRequestResponse(content=''))])
+  File "/home/bsn/validacao_inicializacao_sem_correcao_fHhVgL5a/workspace/src/sa-bsn/system_manager/adaptation_engine/test/test_startup_failure.py", line 31, in check_exit
+    self.assertIsNotNone(proc.poll(), 'Node stayed alive after startup failure')
+  File "/usr/lib/python2.7/unittest/case.py", line 961, in assertIsNotNone
+    self.fail(self._formatMessage(msg, standardMsg))
+  File "/usr/lib/python2.7/unittest/case.py", line 410, in fail
+    raise self.failureException(msg)
+</failure></testcase><testcase classname="__main__.StartupFailure" name="test_engine_stops_without_data_access" time="22.1028"><failure type="AssertionError">Node stayed alive after startup failure
+  File "/usr/lib/python2.7/unittest/case.py", line 329, in run
+    testMethod()
+  File "/home/bsn/validacao_inicializacao_sem_correcao_fHhVgL5a/workspace/src/sa-bsn/system_manager/adaptation_engine/test/test_startup_failure.py", line 49, in test_engine_stops_without_data_access
+    self.check_exit('reli_engine', 'engine_no_data', 22.0)
+  File "/home/bsn/validacao_inicializacao_sem_correcao_fHhVgL5a/workspace/src/sa-bsn/system_manager/adaptation_engine/test/test_startup_failure.py", line 31, in check_exit
+    self.assertIsNotNone(proc.poll(), 'Node stayed alive after startup failure')
+  File "/usr/lib/python2.7/unittest/case.py", line 961, in assertIsNotNone
+    self.fail(self._formatMessage(msg, standardMsg))
+  File "/usr/lib/python2.7/unittest/case.py", line 410, in fail
+    raise self.failureException(msg)
+</failure></testcase><system-out>&lt;![CDATA[
+
+]]&gt;</system-out><system-err>&lt;![CDATA[
+
+]]&gt;</system-err></testsuite>
+-------------------------------------------------
+adaptation_engine/rosunit-startup_failure.xml: 6 tests, 0 errors, 6 failures, 0 skipped
+Summary: 7 tests, 0 errors, 6 failures, 0 skipped

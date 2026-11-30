@@ -1,0 +1,209 @@
+-- Using CATKIN_DEVEL_PREFIX: /home/bsn/validacao_engine_loop_TsGrXEag/workspace/devel
+-- Using CMAKE_PREFIX_PATH: /opt/ros/melodic
+-- This workspace overlays: /opt/ros/melodic
+-- Found PythonInterp: /usr/bin/python2 (found suitable version "2.7.17", minimum required is "2") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python2
+-- Using Debian Python package layout
+-- Using empy: /usr/bin/empy
+-- Using CATKIN_ENABLE_TESTING: ON
+-- Call enable_testing()
+-- Using CATKIN_TEST_RESULTS_DIR: /home/bsn/validacao_engine_loop_L9xxaSHO/xml
+-- Forcing gtest/gmock from source, though one was otherwise available.
+-- Found gtest sources under '/usr/src/googletest': gtests will be built
+-- Found gmock sources under '/usr/src/googletest': gmock will be built
+-- Found PythonInterp: /usr/bin/python2 (found version "2.7.17") 
+-- Using Python nosetests: /usr/bin/nosetests-2.7
+-- catkin 0.7.29
+-- BUILD_SHARED_LIBS is on
+-- BUILD_SHARED_LIBS is on
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- ~~  traversing 14 packages in topological order:
+-- ~~  - lepton
+-- ~~  - libbsn
+-- ~~  - messages
+-- ~~  - services
+-- ~~  - archlib
+-- ~~  - component
+-- ~~  - effector
+-- ~~  - enactor
+-- ~~  - injector
+-- ~~  - logging_infrastructure
+-- ~~  - patient
+-- ~~  - probe
+-- ~~  - repository
+-- ~~  - adaptation_engine
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- +++ processing catkin package: 'lepton'
+-- ==> add_subdirectory(lepton)
+-- +++ processing catkin package: 'libbsn'
+-- ==> add_subdirectory(libbsn)
+-- +++ processing catkin package: 'messages'
+-- ==> add_subdirectory(sa-bsn/messages)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- messages: 4 messages, 0 services
+-- +++ processing catkin package: 'services'
+-- ==> add_subdirectory(sa-bsn/services)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- services: 0 messages, 1 services
+-- +++ processing catkin package: 'archlib'
+-- ==> add_subdirectory(archlib)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- archlib: 8 messages, 3 services
+-- +++ processing catkin package: 'component'
+-- ==> add_subdirectory(sa-bsn/target_system/components/component)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+CMake Warning (dev) at /opt/ros/melodic/share/catkin/cmake/catkin_libraries.cmake:130 (if):
+  Policy CMP0054 is not set: Only interpret if() arguments as variables or
+  keywords when unquoted.  Run "cmake --help-policy CMP0054" for policy
+  details.  Use the cmake_policy command to set the policy and suppress this
+  warning.
+
+  Quoted variables like "component" will no longer be dereferenced when the
+  policy is set to NEW.  Since the policy is not set the OLD behavior will be
+  used.
+Call Stack (most recent call first):
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:258 (catkin_replace_imported_library_targets)
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:102 (_catkin_package)
+  sa-bsn/target_system/components/component/CMakeLists.txt:10 (CATKIN_PACKAGE)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/melodic/share/catkin/cmake/catkin_libraries.cmake:79 (if):
+  Policy CMP0054 is not set: Only interpret if() arguments as variables or
+  keywords when unquoted.  Run "cmake --help-policy CMP0054" for policy
+  details.  Use the cmake_policy command to set the policy and suppress this
+  warning.
+
+  Quoted variables like "component" will no longer be dereferenced when the
+  policy is set to NEW.  Since the policy is not set the OLD behavior will be
+  used.
+Call Stack (most recent call first):
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:261 (catkin_pack_libraries_with_build_configuration)
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:102 (_catkin_package)
+  sa-bsn/target_system/components/component/CMakeLists.txt:10 (CATKIN_PACKAGE)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/melodic/share/catkin/cmake/list_append_deduplicate.cmake:10 (if):
+  Policy CMP0054 is not set: Only interpret if() arguments as variables or
+  keywords when unquoted.  Run "cmake --help-policy CMP0054" for policy
+  details.  Use the cmake_policy command to set the policy and suppress this
+  warning.
+
+  Quoted variables like "component" will no longer be dereferenced when the
+  policy is set to NEW.  Since the policy is not set the OLD behavior will be
+  used.
+Call Stack (most recent call first):
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:264 (list_append_deduplicate)
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:102 (_catkin_package)
+  sa-bsn/target_system/components/component/CMakeLists.txt:10 (CATKIN_PACKAGE)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:319 (if):
+  Policy CMP0054 is not set: Only interpret if() arguments as variables or
+  keywords when unquoted.  Run "cmake --help-policy CMP0054" for policy
+  details.  Use the cmake_policy command to set the policy and suppress this
+  warning.
+
+  Quoted variables like "component" will no longer be dereferenced when the
+  policy is set to NEW.  Since the policy is not set the OLD behavior will be
+  used.
+Call Stack (most recent call first):
+  /opt/ros/melodic/share/catkin/cmake/catkin_package.cmake:102 (_catkin_package)
+  sa-bsn/target_system/components/component/CMakeLists.txt:10 (CATKIN_PACKAGE)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- +++ processing catkin package: 'effector'
+-- ==> add_subdirectory(sa-bsn/target_system/effectors/param_adapter)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'enactor'
+-- ==> add_subdirectory(sa-bsn/system_manager/enactor)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'injector'
+-- ==> add_subdirectory(sa-bsn/simulation/injector)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'logging_infrastructure'
+-- ==> add_subdirectory(sa-bsn/logging_infrastructure/logger)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'patient'
+-- ==> add_subdirectory(sa-bsn/environment/patient)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'probe'
+-- ==> add_subdirectory(sa-bsn/target_system/probes/collector)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'repository'
+-- ==> add_subdirectory(sa-bsn/knowledge_repository/data_access)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- +++ processing catkin package: 'adaptation_engine'
+-- ==> add_subdirectory(sa-bsn/system_manager/adaptation_engine)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/bsn/validacao_engine_loop_TsGrXEag/workspace/build
+[  3%] Built target lepton
+[ 14%] Built target libbsn
+[ 14%] Built target _messages_generate_messages_check_deps_TargetSystemData
+[ 14%] Built target _messages_generate_messages_check_deps_SensorData
+[ 14%] Built target std_msgs_generate_messages_lisp
+[ 14%] Built target _messages_generate_messages_check_deps_ReconfigurationCommand
+[ 14%] Built target _messages_generate_messages_check_deps_CommandControl
+[ 16%] Built target messages_generate_messages_lisp
+[ 16%] Built target std_msgs_generate_messages_py
+[ 18%] Built target messages_generate_messages_py
+[ 18%] Built target std_msgs_generate_messages_nodejs
+[ 21%] Built target messages_generate_messages_nodejs
+[ 21%] Built target std_msgs_generate_messages_cpp
+[ 23%] Built target messages_generate_messages_cpp
+[ 23%] Built target std_msgs_generate_messages_eus
+[ 25%] Built target messages_generate_messages_eus
+[ 25%] Built target messages_generate_messages
+[ 25%] Built target _services_generate_messages_check_deps_PatientData
+[ 25%] Built target services_generate_messages_lisp
+[ 27%] Built target services_generate_messages_eus
+[ 28%] Built target services_generate_messages_nodejs
+[ 29%] Built target services_generate_messages_cpp
+[ 30%] Built target services_generate_messages_py
+[ 30%] Built target services_generate_messages
+[ 30%] Built target _archlib_generate_messages_check_deps_EffectorRegister
+[ 30%] Built target _archlib_generate_messages_check_deps_Strategy
+[ 30%] Built target _archlib_generate_messages_check_deps_Persist
+[ 30%] Built target _archlib_generate_messages_check_deps_Uncertainty
+[ 30%] Built target _archlib_generate_messages_check_deps_Status
+[ 30%] Built target _archlib_generate_messages_check_deps_DataAccessRequest
+[ 30%] Built target _archlib_generate_messages_check_deps_AdaptationCommand
+[ 30%] Built target _archlib_generate_messages_check_deps_EnergyStatus
+[ 30%] Built target _archlib_generate_messages_check_deps_Event
+[ 30%] Built target _archlib_generate_messages_check_deps_EngineRequest
+[ 30%] Built target _archlib_generate_messages_check_deps_Exception
+[ 37%] Built target archlib_generate_messages_py
+[ 43%] Built target archlib_generate_messages_nodejs
+[ 49%] Built target archlib_generate_messages_lisp
+[ 55%] Built target archlib_generate_messages_cpp
+[ 62%] Built target archlib_generate_messages_eus
+[ 62%] Built target archlib_generate_messages
+[ 64%] Built target archlib
+[ 67%] Built target g4t1
+[ 69%] Built target g3t1_2
+[ 72%] Built target g3t1_1
+[ 75%] Built target g3t1_3
+[ 77%] Built target g3t1_6
+[ 80%] Built target g3t1_4
+[ 83%] Built target g3t1_5
+[ 85%] Built target param_adapter
+[ 88%] Built target enactor
+[ 89%] Built target injector
+[ 90%] Built target logger
+[ 91%] Built target patient
+[ 92%] Built target collector
+[ 94%] Built target data_access
+[ 97%] Built target cost_engine
+[100%] Built target reli_engine
+Base path: /home/bsn/validacao_engine_loop_TsGrXEag/workspace
+Source space: /home/bsn/validacao_engine_loop_TsGrXEag/workspace/src
+Build space: /home/bsn/validacao_engine_loop_TsGrXEag/workspace/build
+Devel space: /home/bsn/validacao_engine_loop_TsGrXEag/workspace/devel
+Install space: /home/bsn/validacao_engine_loop_TsGrXEag/workspace/install
+####
+#### Running command: "cmake /home/bsn/validacao_engine_loop_TsGrXEag/workspace/src -DCATKIN_ENABLE_TESTING=ON -DCATKIN_TEST_RESULTS_DIR=/home/bsn/validacao_engine_loop_L9xxaSHO/xml -DCATKIN_DEVEL_PREFIX=/home/bsn/validacao_engine_loop_TsGrXEag/workspace/devel -DCMAKE_INSTALL_PREFIX=/home/bsn/validacao_engine_loop_TsGrXEag/workspace/install -G Unix Makefiles" in "/home/bsn/validacao_engine_loop_TsGrXEag/workspace/build"
+####
+####
+#### Running command: "make -j1 -l1" in "/home/bsn/validacao_engine_loop_TsGrXEag/workspace/build"
+####
